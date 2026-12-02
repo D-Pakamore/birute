@@ -5,6 +5,8 @@
 **Base:** hero implementation + `docs/LANDING_PAGE_IMPLEMENTATION.md`  
 **Scope:** Complete one-page site (services, about, contact, footer) and SV/LT/EN content. No merge or deploy.
 
+**Superseded for language UI:** button labels/order and permanent placement are corrected in [LANGUAGE_SWITCH_CORRECTION.md](LANGUAGE_SWITCH_CORRECTION.md) / [LANGUAGE_SWITCH_CORRECTION_REPORT.md](LANGUAGE_SWITCH_CORRECTION_REPORT.md) (LT | EN | SE, always visible outside the collapsible nav).
+
 ## Commit / files
 
 Primary commit on this branch after implementation (see `git log`). Changed/added:

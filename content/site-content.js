@@ -12,9 +12,9 @@
       "contact.addressLines": ["Låsfjädersgatan 11", "Hackefors", "589 41 Linköping"],
       "software.names": ["Visma Spcs", "Visma eEkonomi", "Pyramid", "Fortnox", "Excel"],
       languages: {
-        sv: "Svenska (SV)",
         lt: "Lietuvių (LT)",
-        en: "English (EN)"
+        en: "English (EN)",
+        sv: "Svenska (SE)"
       }
     },
     locales: {

@@ -12,11 +12,7 @@
     <link rel="icon" href="berifors-assets/assets/favicon/favicon.svg" type="image/svg+xml" />
     <link rel="alternate icon" href="berifors-assets/assets/favicon/favicon.ico" />
     <link rel="apple-touch-icon" href="berifors-assets/assets/favicon/apple-touch-icon.png" />
-    <link rel="stylesheet" href="css/style.css" />
-    <script>
-      document.documentElement.classList.remove("no-js");
-      document.documentElement.classList.add("js");
-    </script>
+    <link rel="stylesheet" href="css/style.css?v=20261202-lang1" />
   </head>
   <body>
     <a class="skip-link" href="#main" data-i18n="a11y.skip">Hoppa till innehåll</a>
@@ -39,6 +35,76 @@
           />
         </a>
 
+        <div class="site-header__toolbar">
+          <div
+            class="lang-switch"
+            id="lang-switch"
+            role="group"
+            data-i18n-aria-label="a11y.language"
+            aria-label="Välj språk"
+            hidden
+          >
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="lt"
+              lang="lt"
+              aria-pressed="false"
+              aria-label="Lietuvių (LT)"
+            >
+              LT
+            </button>
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              lang="en"
+              aria-pressed="false"
+              aria-label="English (EN)"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="sv"
+              lang="sv"
+              aria-pressed="true"
+              aria-label="Svenska (SE)"
+            >
+              SE
+            </button>
+          </div>
+
+          <button
+            class="menu-toggle"
+            type="button"
+            id="menu-toggle"
+            aria-controls="site-nav"
+            aria-expanded="false"
+            hidden
+          >
+            <img
+              class="menu-toggle__icon menu-toggle__icon--open"
+              src="berifors-assets/assets/icons/copper/menu.svg"
+              alt=""
+              width="24"
+              height="24"
+              decoding="async"
+            />
+            <img
+              class="menu-toggle__icon menu-toggle__icon--close"
+              src="berifors-assets/assets/icons/copper/close.svg"
+              alt=""
+              width="24"
+              height="24"
+              decoding="async"
+              hidden
+            />
+            <span class="visually-hidden" data-menu-label data-i18n="a11y.menuOpen">Öppna meny</span>
+          </button>
+        </div>
+
         <nav class="site-nav" id="site-nav" data-i18n-aria-label="a11y.mainNav" aria-label="Huvudnavigation">
           <ul class="site-nav__list">
             <li>
@@ -53,46 +119,7 @@
               >
             </li>
           </ul>
-
-          <div class="lang-switch" role="group" data-i18n-aria-label="a11y.language" aria-label="Välj språk">
-            <button type="button" class="lang-switch__btn" data-lang="sv" aria-pressed="true" aria-label="Svenska (SV)">
-              SV
-            </button>
-            <button type="button" class="lang-switch__btn" data-lang="lt" aria-pressed="false" aria-label="Lietuvių (LT)">
-              LT
-            </button>
-            <button type="button" class="lang-switch__btn" data-lang="en" aria-pressed="false" aria-label="English (EN)">
-              EN
-            </button>
-          </div>
         </nav>
-
-        <button
-          class="menu-toggle"
-          type="button"
-          id="menu-toggle"
-          aria-controls="site-nav"
-          aria-expanded="false"
-        >
-          <img
-            class="menu-toggle__icon menu-toggle__icon--open"
-            src="berifors-assets/assets/icons/copper/menu.svg"
-            alt=""
-            width="24"
-            height="24"
-            decoding="async"
-          />
-          <img
-            class="menu-toggle__icon menu-toggle__icon--close"
-            src="berifors-assets/assets/icons/copper/close.svg"
-            alt=""
-            width="24"
-            height="24"
-            decoding="async"
-            hidden
-          />
-          <span class="visually-hidden" data-menu-label data-i18n="a11y.menuOpen">Öppna meny</span>
-        </button>
       </div>
     </header>
 
@@ -341,7 +368,7 @@
       </div>
     </footer>
 
-    <script src="content/site-content.js" defer></script>
-    <script src="js/main.js" defer></script>
+    <script src="content/site-content.js?v=20261202-lang1" defer></script>
+    <script src="js/main.js?v=20261202-lang1" defer></script>
   </body>
 </html>
