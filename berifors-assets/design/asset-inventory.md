@@ -182,7 +182,8 @@
 
 ## Illustrations
 
-- `assets/illustrations/hero-botanical.svg` — Botanical sprig
+- `assets/illustrations/hero-original-artwork.webp` — Approved hero illustration derived from the new mockup (835 × 740, feathered transparent edges)
+- `assets/illustrations/hero-botanical.svg` — Botanical sprig (historical hero; optional secondary asset)
 - `assets/illustrations/hero-botanical-mono.svg` — Botanical sprig monochrome
 - `assets/illustrations/heart-flourish.svg` — Botanical heart flourish
 - `assets/illustrations/section-divider.svg` — Botanical section divider

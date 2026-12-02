@@ -2,6 +2,8 @@
 
 Asset coverage package, version 1.0. Based on the approved warm Scandinavian landing-page concept: ivory backgrounds, chocolate typography, deep copper controls, a restrained botanical hero and three main service cards. This is a standalone asset pack, **not an implementation of the website**.
 
+**Project hero revision:** see [the approved hero implementation brief](../docs/HERO_IMPLEMENTATION.md) and [reference screenshot](../docs/references/hero-approved.png). The new `assets/illustrations/hero-original-artwork.webp` is the active hero artwork; the old sprig and preview are preserved as historical references. The original ZIP is unchanged. No contact form in version 1.
+
 ## Quick start
 
 1. Extract this ZIP at the desired location in the repository. It contains one top-level `berifors-assets/` folder; no existing code needs replacing.
@@ -29,9 +31,9 @@ Asset coverage package, version 1.0. Based on the approved warm Scandinavian lan
 
 | Placement | File or token |
 |---|---|
-| Desktop nav | `assets/logos/logo-horizontal-primary.svg` on white; height 48–52px |
-| Mobile nav | same logo at 40px, or `logo-wordmark-primary.svg` if space is restricted; menu icon |
-| Hero | `assets/illustrations/hero-botanical.svg`; ivory background; dark chocolate text |
+| Desktop nav | `assets/logos/logo-wordmark-primary.svg` on white; follow the hero brief |
+| Mobile nav | compact primary wordmark; menu icon; follow the hero brief |
+| Hero | `assets/illustrations/hero-original-artwork.webp`; ivory background; dark chocolate text; older sprig retained as historical reference |
 | Kontakta oss | `assets/buttons/labeled/contact-default.svg` (reference); live primary button |
 | Boka ett möte | `assets/buttons/labeled/book-meeting-default.svg` (reference); live primary button |
 | Våra tjänster | `assets/buttons/labeled/services-default.svg` (reference); live secondary button |
@@ -40,7 +42,7 @@ Asset coverage package, version 1.0. Based on the approved warm Scandinavian lan
 | Rådgivning | `assets/icons/tiles/advisory.svg` or `icons/copper/advisory.svg` |
 | Löpande redovisning card | `assets/icons/tiles/calculator.svg` |
 | Läs mer | `assets/icons/copper/arrow-right.svg` with live text |
-| Contact | `assets/buttons/labeled/send-message-default.svg` (reference); live form and submit button |
+| Contact | Verified contact information only in version 1; no form or submit button |
 | Footer | Chocolate background, ivory slogan; optional `logo-horizontal-reversed.svg` |
 | Browser tab | `assets/favicon/favicon.svg`, fallback `favicon.ico` |
 | Social sharing | `assets/social/og-cover.png` (widely supported), SVG source alongside |

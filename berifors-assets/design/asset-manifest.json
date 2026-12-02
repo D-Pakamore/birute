@@ -2308,5 +2308,16 @@
       1200,
       630
     ]
+  },
+  {
+    "path": "assets/illustrations/hero-original-artwork.webp",
+    "category": "illustrations",
+    "name": "Approved client-derived hero artwork",
+    "format": "webp",
+    "dimensions": [
+      835,
+      740
+    ],
+    "decorative": true
   }
 ]

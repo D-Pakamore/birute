@@ -1,8 +1,10 @@
 # Berifors Redovisning AB — Website design specification
 
-**Version:** 1.0 · **Scope:** Static Swedish one-page website · **Status:** Design baseline, implementation not started
+**Version:** 1.1 · **Scope:** Static Swedish one-page website · **Status:** Design baseline, implementation not started
 
 This is the project-level design reference for the approved landing page direction. The asset pack remains the source of exact asset files and reusable design tokens. This specification takes precedence over the asset preview for release scope: **no contact form in version 1**. The preview is a visual specimen, not a production template.
+
+**Hero revision:** The user approved the new [hero mockup](references/hero-approved.png) incorporating the original client's illustration. Follow [HERO_IMPLEMENTATION.md](HERO_IMPLEMENTATION.md) for all header/hero-specific requirements. It supersedes the previous botanical sprig, compact hero artwork sizes, hero grid, header width/logo choice and desktop-to-mobile breakpoints. The global palette and other sections remain unchanged.
 
 ## 1. Brand direction
 
@@ -87,7 +89,7 @@ The specimen's heading scale is retained. The remaining sizes are proposed imple
 
 | Element | Size | Line height | Notes |
 |---|---|---|---|
-| H1 | `clamp(38px, 5.5vw, 72px)` | 1.15 | Chocolate; letter spacing -0.03em; italic final phrase |
+| H1 | `clamp(38px, 5.5vw, 72px)` | 1.15 | Chocolate; letter spacing -0.03em; italic entire second sentence for the revised hero |
 | H2 | `clamp(28px, 4vw, 40px)` | 1.15 | Chocolate |
 | H3 | 24px | 1.2 | Chocolate; service card title |
 | Body | 16px | 1.55–1.65 | Taupe or chocolate |
@@ -103,7 +105,7 @@ No font binaries are included. Before implementation, obtain appropriately licen
 
 ## 4. Layout and spacing
 
-The approved prototype is represented by [preview.html](../berifors-assets/preview.html). Use a mobile-first responsive layout, generous breathing room and consistent alignment.
+The earlier landing-page specimen is [preview.html](../berifors-assets/preview.html); the new approved hero is [hero-approved.png](references/hero-approved.png) and has its own [implementation brief](HERO_IMPLEMENTATION.md). Use a mobile-first responsive layout, generous breathing room and consistent alignment.
 
 | Token / layout measure | Value |
 |---|---|
@@ -125,12 +127,12 @@ The approved prototype is represented by [preview.html](../berifors-assets/previ
 | Mobile service section padding | 40px vertical |
 | Desktop service card gap / padding | 20px / 24px |
 
-Use 1120px for the initial landing page to match the specimen; 1200px is the maximum reusable design token, not a competing page width. On smaller screens, content should shrink fluidly without horizontal scrolling.
+Use 1120px for the remaining landing-page sections to match the specimen; 1200px is the reusable design token. The revised header/hero uses a separate maximum width of 1440px as specified in the hero brief. On smaller screens, content should shrink fluidly without horizontal scrolling.
 
 ### Responsive rules
 
-- Above 720px: horizontal navigation when space permits; hero two columns (approximately 1.5:0.7 text/artwork); three equal service cards where readable.
-- At 720px and below: logo plus menu button; vertical hero content and artwork; single-column service cards; compact spacing. Illustration height up to approximately 190px (340px on desktop); preserve intrinsic aspect ratio.
+- Header/hero: follow the dedicated brief (two columns at 1024px and above; stacked at 1023px and below; artwork full-width within responsive limits). Do not apply the old 190/340px artwork caps.
+- Services: three equal service cards where readable; at 720px and below use a single column and compact spacing.
 - At narrow tablet widths, stack elements sooner or use two service columns if labels become cramped; this is a proposed adaptation, not a mandatory extra breakpoint.
 - Test at 320, 360, 390, 768, 1024 and 1440 CSS pixels; verify touch controls, text enlargement and no horizontal overflow.
 
@@ -139,7 +141,7 @@ Use 1120px for the initial landing page to match the specimen; 1200px is the max
 | Order | Section / anchor | Visual direction |
 |---|---|---|
 | 1 | Header / navigation | White surface, horizontal logo left, Tjänster, Om oss and Kontakta oss right |
-| 2 | Hero / top | Ivory, eyebrow, expressive serif H1, short description, two CTA styles, botanical SVG to the right (below text on mobile) |
+| 2 | Hero / top | Ivory, eyebrow, expressive serif H1, short description, two CTA styles, recognisable client-derived floral/book WebP to the right (below text and CTAs on mobile) |
 | 3 | Services / #services | Linen band, centered H2, three white cards, consistent icon tiles |
 | 4 | About / #about | Ivory, short company introduction and values; optional heart flourish |
 | 5 | Contact / #contact | Simple contact-information section, no form; use verified company details only |
@@ -165,7 +167,7 @@ The three service names and short phrases are prototype copy; verify actual serv
 
 ### Header and mobile navigation
 
-Use the primary horizontal SVG on white. Keep logo proportions and clear space (proposed minimum 12px around artwork). Suggested minimum horizontal logo width 150px; if needed use the wordmark variant. On mobile, use a real button with menu/close SVG, expanded state, accessible name and keyboard support. A simple vertically stacked menu below the header is the proposed default; close when a link is chosen or Escape is pressed. Keep navigation usable without JavaScript (e.g. visible fallback links). Do not add a separate route for each section.
+Use the existing primary wordmark SVG on white for the revised header; follow the hero brief for exact logo selection and proportions. Keep logo proportions and clear space (proposed minimum 12px around artwork). Suggested minimum horizontal logo width 150px; if needed use the wordmark variant. On mobile, use a real button with menu/close SVG, expanded state, accessible name and keyboard support. A simple vertically stacked menu below the header is the proposed default; close when a link is chosen or Escape is pressed. Keep navigation usable without JavaScript (e.g. visible fallback links). Do not add a separate route for each section.
 
 ### Buttons and links
 
@@ -179,7 +181,7 @@ White background on linen, 10px radius, 24px padding, 48×48px icon tile, 16px b
 
 ### Imagery and decorative details
 
-Use the hero botanical sprig as the main decorative illustration; the heart flourish may support the about section. Use no more than one dominant decorative motif per section. Preserve the SVG viewBox and aspect ratio. Decorative images use empty alt text; logo link has an accessible company name. Use icons from a consistent set, typically 24px outlines or 48px tiles. Fixed copper external SVGs are suitable for img elements; currentColor assets inherit colour only when used inline. Never rely on a decorative icon as the only information.
+Use the new standalone client-derived hero artwork WebP as the main decorative illustration; the older botanical sprig remains an optional secondary asset, not the hero. The heart flourish may support the about section. Use no more than one dominant decorative motif per section. Preserve the SVG viewBox and aspect ratio. Decorative images use empty alt text; logo link has an accessible company name. Use icons from a consistent set, typically 24px outlines or 48px tiles. Fixed copper external SVGs are suitable for img elements; currentColor assets inherit colour only when used inline. Never rely on a decorative icon as the only information.
 
 ### Motion
 
@@ -191,12 +193,12 @@ All paths below are relative to the repository root. See the [complete inventory
 
 | Placement | Asset |
 |---|---|
-| Primary nav logo | `berifors-assets/assets/logos/logo-horizontal-primary.svg` |
+| Primary nav logo | `berifors-assets/assets/logos/logo-wordmark-primary.svg` |
 | Compact nav | `berifors-assets/assets/logos/logo-wordmark-primary.svg` |
 | Reversed logo | `berifors-assets/assets/logos/logo-horizontal-reversed.svg` |
 | Single-colour logo | `berifors-assets/assets/logos/logo-horizontal-mono-dark.svg` |
 | Brand monogram | `berifors-assets/assets/logos/monogram.svg` |
-| Hero | `berifors-assets/assets/illustrations/hero-botanical.svg` |
+| Hero | `berifors-assets/assets/illustrations/hero-original-artwork.webp` |
 | About ornament | `berifors-assets/assets/illustrations/heart-flourish.svg` |
 | Accounting | `berifors-assets/assets/icons/tiles/accounting.svg` |
 | Payroll | `berifors-assets/assets/icons/tiles/payroll.svg` |
@@ -225,10 +227,11 @@ Before release:
 
 ## 9. Reference hierarchy
 
-1. This document: version 1 scope, brand direction and design decisions.
-2. [CSS tokens](../berifors-assets/design/tokens.css) and [JSON tokens](../berifors-assets/design/tokens.json): exact reusable values.
-3. [Asset pack README](../berifors-assets/README.md), [inventory](../berifors-assets/design/asset-inventory.md), [manifest](../berifors-assets/design/asset-manifest.json): available assets and usage rules.
-4. [Preview](../berifors-assets/preview.html): visual reference, not production page; form and gallery excluded from the actual website.
-5. [Contrast audit](../berifors-assets/design/contrast.md): colour pair calculations.
+1. [Hero implementation brief](HERO_IMPLEMENTATION.md) and [approved hero screenshot](references/hero-approved.png): latest header/hero design, specific responsive rules and acceptance criteria.
+2. This document: version 1 scope, brand direction and general design decisions.
+3. [CSS tokens](../berifors-assets/design/tokens.css) and [JSON tokens](../berifors-assets/design/tokens.json): exact reusable values.
+4. [Asset pack README](../berifors-assets/README.md), [inventory](../berifors-assets/design/asset-inventory.md), [manifest](../berifors-assets/design/asset-manifest.json): available assets and usage rules.
+5. [Preview](../berifors-assets/preview.html): visual reference, not production page; form and gallery excluded from the actual website.
+6. [Contrast audit](../berifors-assets/design/contrast.md): colour pair calculations.
 
 New detail choices in this document (type sizes beyond the specimen, mobile menu behaviour, motion duration, test viewport widths, separate contact anchor and logo clear space) are proposed design defaults rather than additional user approvals. Keep the core palette, prototype direction and explicit no-form/empty-files requirements unchanged.
