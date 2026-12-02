@@ -4,7 +4,7 @@ Static Swedish one-page website for Berifors Redovisning AB, with Lithuanian and
 
 ## Current status
 
-The full landing page (header, hero, services, about, contact, footer) is implemented with centralized SV/LT/EN content. Language controls are permanently visible as **LT | EN | SE** (Swedish uses display label SE, internal code `sv`). See [docs/LANDING_PAGE_IMPLEMENTATION.md](docs/LANDING_PAGE_IMPLEMENTATION.md), [docs/LANGUAGE_SWITCH_CORRECTION.md](docs/LANGUAGE_SWITCH_CORRECTION.md) and the related reports. Owner review is required before release.
+The full landing page (header, hero, services, about, contact, footer) is implemented with centralized SV/LT/EN content. Language controls are **LT | EN | SE** (Swedish uses display label SE, internal code `sv`). On desktop they are visible beside the navigation; on mobile and compact layouts they appear inside the hamburger menu only. See [docs/LANDING_PAGE_IMPLEMENTATION.md](docs/LANDING_PAGE_IMPLEMENTATION.md), [docs/LANGUAGE_SWITCH_CORRECTION.md](docs/LANGUAGE_SWITCH_CORRECTION.md) and the related reports. Owner review is required before release.
 
 ## Run locally
 

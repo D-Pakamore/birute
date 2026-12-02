@@ -406,35 +406,6 @@ a {
   color: var(--brand-white);
 }
 
-/* Compact: language on its own row if needed for 320–480 */
-@media (max-width: 380px) {
-  .site-header__inner {
-    grid-template-columns: minmax(0, 1fr) auto;
-    grid-template-areas:
-      "logo toggle"
-      "lang lang"
-      "nav nav";
-  }
-
-  .site-header__toolbar {
-    grid-area: toggle;
-  }
-
-  .js-i18n .lang-switch {
-    grid-area: lang;
-    width: 100%;
-  }
-
-  .js-i18n .site-header__toolbar {
-    display: contents;
-  }
-
-  .js-i18n .menu-toggle {
-    grid-area: toggle;
-    justify-self: end;
-  }
-}
-
 .no-js .lang-switch,
 .no-js .menu-toggle {
   display: none !important;
@@ -447,12 +418,26 @@ a {
 }
 
 @media (max-width: 1099px) {
+  /* Keep the closed mobile header to one compact row. */
+  .js-nav .site-header__inner {
+    grid-template-areas: "logo toolbar";
+    row-gap: 0;
+  }
+
+  .js-nav .site-nav .lang-switch {
+    margin-top: 0.85rem;
+    padding-top: 0.85rem;
+    border-top: 1px solid var(--brand-linen);
+    gap: 0.35rem;
+  }
+
   .js-nav .menu-toggle:not([hidden]) {
     display: inline-flex;
   }
 
   .js-nav .site-nav {
     display: none;
+    grid-area: auto;
     position: absolute;
     left: 0;
     right: 0;
@@ -668,8 +653,8 @@ a {
     width: min(100% - 4rem, 1440px);
     min-height: 88px;
     padding-block: 0.85rem;
-    grid-template-columns: auto minmax(0, 1fr) auto;
-    grid-template-areas: "logo nav toolbar";
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas: "logo nav";
     column-gap: 1.5rem;
     row-gap: 0;
   }
@@ -682,9 +667,15 @@ a {
     display: none !important;
   }
 
+  .no-js .site-header__inner {
+    grid-template-areas: "logo nav";
+  }
+
   .site-nav,
   .js-nav .site-nav {
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
     position: static;
     width: auto;
     padding: 0;
@@ -717,7 +708,7 @@ a {
   }
 
   .site-header__toolbar {
-    gap: 0.35rem;
+    display: none;
   }
 
   .lang-switch {
