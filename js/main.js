@@ -5,6 +5,13 @@
   var ALLOWED = ["sv", "lt", "en"];
   var MOBILE_NAV_MAX = 1099;
   var REQUIRED_LOCALE_KEYS = null;
+  var SECTION_IDS = {
+    top: true,
+    main: true,
+    services: true,
+    about: true,
+    contact: true
+  };
 
   var toggle = document.getElementById("menu-toggle");
   var nav = document.getElementById("site-nav");
@@ -36,6 +43,14 @@
     }
 
     return null;
+  }
+
+  function prefersReducedMotion() {
+    try {
+      return window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    } catch (error) {
+      return false;
+    }
   }
 
   function isMobileNav() {
@@ -99,8 +114,125 @@
     }
   }
 
+  function focusTarget(element) {
+    if (!element) {
+      return;
+    }
+
+    var focusEl = element;
+    if (element.id === "top" || element === document.body) {
+      focusEl = document.querySelector(".site-logo") || element;
+    } else if (element.id === "main") {
+      focusEl = element;
+    } else {
+      focusEl =
+        element.querySelector("h1, h2, h3, [tabindex]") ||
+        element;
+    }
+
+    if (!focusEl.hasAttribute("tabindex") && focusEl.tabIndex < 0) {
+      focusEl.setAttribute("tabindex", "-1");
+    }
+
+    try {
+      focusEl.focus({ preventScroll: true });
+    } catch (error) {
+      focusEl.focus();
+    }
+  }
+
+  function scrollToElement(element) {
+    if (!element) {
+      return;
+    }
+
+    try {
+      element.scrollIntoView({
+        behavior: prefersReducedMotion() ? "auto" : "smooth",
+        block: "start"
+      });
+    } catch (error) {
+      element.scrollIntoView(true);
+    }
+
+    focusTarget(element);
+  }
+
+  function isUnmodifiedPrimaryClick(event) {
+    if (event.defaultPrevented) {
+      return false;
+    }
+
+    if (typeof event.button === "number" && event.button !== 0) {
+      return false;
+    }
+
+    return !(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey);
+  }
+
+  function resolveSameDocumentTarget(anchor) {
+    if (!(anchor instanceof HTMLAnchorElement)) {
+      return null;
+    }
+
+    var href = anchor.getAttribute("href");
+    if (!href || href.charAt(0) !== "#") {
+      return null;
+    }
+
+    var id = href.slice(1);
+    if (!id || !Object.prototype.hasOwnProperty.call(SECTION_IDS, id)) {
+      return null;
+    }
+
+    try {
+      if (anchor.origin && anchor.origin !== window.location.origin) {
+        return null;
+      }
+      if (anchor.pathname && anchor.pathname !== window.location.pathname) {
+        return null;
+      }
+    } catch (error) {
+      /* ignore URL parsing issues and fall through to ID lookup */
+    }
+
+    return document.getElementById(id);
+  }
+
+  function enhanceSectionNavigation() {
+    document.addEventListener("click", function (event) {
+      if (!isUnmodifiedPrimaryClick(event)) {
+        return;
+      }
+
+      var target = event.target;
+      if (!(target instanceof Element)) {
+        return;
+      }
+
+      var anchor = target.closest("a[href^='#']");
+      if (!anchor || !document.documentElement.contains(anchor)) {
+        return;
+      }
+
+      var destination = resolveSameDocumentTarget(anchor);
+      if (!destination) {
+        return;
+      }
+
+      event.preventDefault();
+
+      if (nav && nav.contains(anchor)) {
+        closeMenu();
+      }
+
+      scrollToElement(destination);
+    });
+  }
+
   function enhanceNavigation() {
     if (!toggle || !nav) {
+      enhanceSectionNavigation();
       return;
     }
 
@@ -123,20 +255,9 @@
       }
     });
 
-    nav.addEventListener("click", function (event) {
-      var target = event.target;
-      if (!(target instanceof Element)) {
-        return;
-      }
-
-      var link = target.closest("a[href]");
-      if (link && nav.contains(link)) {
-        closeMenu();
-      }
-    });
-
     window.addEventListener("resize", syncViewport);
     syncViewport();
+    enhanceSectionNavigation();
   }
 
   function collectRequiredLocaleKeys() {
@@ -252,17 +373,8 @@
   }
 
   function resolveInitialLang() {
-    return readQueryLang() || readStoredLang() || "sv";
-  }
-
-  function updateQueryLang(lang) {
-    try {
-      var url = new URL(window.location.href);
-      url.searchParams.set("lang", lang);
-      window.history.replaceState({}, "", url.pathname + url.search + url.hash);
-    } catch (error) {
-      /* ignore history/URL issues */
-    }
+    // Saved explicit choice wins over legacy ?lang= query.
+    return readStoredLang() || readQueryLang() || "sv";
   }
 
   function applyShared() {
@@ -366,7 +478,7 @@
     updateMenuLabel(!!menuOpen);
   }
 
-  function setLanguage(lang, options) {
+  function setLanguage(lang) {
     var normalized = normalizeLang(lang);
     if (!normalized || !i18nReady) {
       return false;
@@ -374,11 +486,6 @@
 
     applyLocale(normalized);
     writeStoredLang(normalized);
-
-    if (!options || options.updateUrl !== false) {
-      updateQueryLang(normalized);
-    }
-
     return true;
   }
 
@@ -406,26 +513,38 @@
     document.documentElement.classList.remove("no-js");
     document.documentElement.classList.add("js-i18n");
 
-    var initial = resolveInitialLang();
-    setLanguage(initial, { updateUrl: true });
+    setLanguage(resolveInitialLang());
+
+    function focusLangButton(button) {
+      try {
+        button.focus({ preventScroll: true });
+      } catch (error) {
+        var y = window.scrollY;
+        button.focus();
+        window.scrollTo(0, y);
+      }
+    }
 
     langButtons.forEach(function (button) {
       button.addEventListener("click", function () {
         var next = normalizeLang(button.getAttribute("data-lang"));
         if (!next || next === currentLang) {
-          button.focus();
+          focusLangButton(button);
           return;
         }
 
         var y = window.scrollY;
-        setLanguage(next, { updateUrl: true });
-        button.focus();
+        var menuWasOpen = toggle && toggle.getAttribute("aria-expanded") === "true";
+        setLanguage(next);
+        if (menuWasOpen) {
+          setOpen(true);
+        }
+        focusLangButton(button);
         window.scrollTo(0, y);
+        window.requestAnimationFrame(function () {
+          window.scrollTo(0, y);
+        });
       });
-    });
-
-    window.addEventListener("popstate", function () {
-      setLanguage(resolveInitialLang(), { updateUrl: false });
     });
   }
 
