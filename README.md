@@ -1,12 +1,10 @@
 # Berifors Redovisning AB
 
-Static Swedish one-page website for Berifors Redovisning AB. Version 1 is plain HTML, CSS and vanilla JavaScript — no form, backend, database, build tooling or npm dependencies.
+Static Swedish one-page website for Berifors Redovisning AB, with Lithuanian and English language switching. Version 1 is plain HTML, CSS and vanilla JavaScript — no form, backend, database, build tooling or npm dependencies.
 
 ## Current status
 
-The **header/navigation and hero** are implemented per [docs/HERO_IMPLEMENTATION.md](docs/HERO_IMPLEMENTATION.md) and the approved mockup [docs/references/hero-approved.png](docs/references/hero-approved.png). Remaining landing-page sections (services, about, contact, footer) wait for review of this milestone. See [docs/HERO_IMPLEMENTATION_REPORT.md](docs/HERO_IMPLEMENTATION_REPORT.md).
-
-Nav and hero CTAs are visual placeholders until verified destinations and contact details are supplied.
+The full landing page (header, hero, services, about, contact, footer) is implemented with centralized SV/LT/EN content. See [docs/LANDING_PAGE_IMPLEMENTATION.md](docs/LANDING_PAGE_IMPLEMENTATION.md) and [docs/LANDING_PAGE_IMPLEMENTATION_REPORT.md](docs/LANDING_PAGE_IMPLEMENTATION_REPORT.md). Owner review is required before release.
 
 ## Run locally
 
@@ -16,23 +14,23 @@ Any static file server from the repository root works, for example:
 python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Open `http://127.0.0.1:8765/`.
+Open `http://127.0.0.1:8765/`. Optional language query: `?lang=sv`, `?lang=lt`, or `?lang=en`.
 
 ## Design reference
 
-1. [Hero implementation brief](docs/HERO_IMPLEMENTATION.md) and [approved hero screenshot](docs/references/hero-approved.png)
-2. [Website design specification](docs/DESIGN.md)
-3. [Design tokens](berifors-assets/design/tokens.css)
-4. [Asset pack README](berifors-assets/README.md)
-
-The asset pack’s [preview](berifors-assets/preview.html) is a visual specimen, not the production page.
+1. [Landing page implementation brief](docs/LANDING_PAGE_IMPLEMENTATION.md)
+2. [Hero implementation brief](docs/HERO_IMPLEMENTATION.md) and [approved hero screenshot](docs/references/hero-approved.png)
+3. [Website design specification](docs/DESIGN.md)
+4. [Design tokens](berifors-assets/design/tokens.css)
+5. [Asset pack README](berifors-assets/README.md)
 
 ## Structure
 
-- `index.html` — landing page (header + hero)
+- `index.html` — one-page site (Swedish no-JS fallback)
 - `css/style.css` — website stylesheet
-- `js/main.js` — mobile menu interactions
+- `js/main.js` — mobile menu and locale switching
+- `content/site-content.js` — centralized SV/LT/EN + shared facts
 - `fonts/` — locally hosted Playfair Display and Inter (OFL)
-- `docs/` — design specs and implementation report
+- `docs/` — design specs and implementation reports
 - `berifors-assets/` — brand assets and tokens
 - `berifors-assets.zip` — original archive, retained unchanged
