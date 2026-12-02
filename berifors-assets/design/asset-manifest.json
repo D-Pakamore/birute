@@ -1,0 +1,2312 @@
+[
+  {
+    "path": "assets/logos/logo-horizontal-primary.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      325,
+      86
+    ]
+  },
+  {
+    "path": "assets/logos/logo-wordmark-primary.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      272,
+      92
+    ]
+  },
+  {
+    "path": "assets/logos/logo-stacked-primary.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      270,
+      190
+    ]
+  },
+  {
+    "path": "assets/logos/logo-symbol-primary.svg",
+    "category": "logos",
+    "name": "Berifors book and quill",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      80,
+      80
+    ]
+  },
+  {
+    "path": "assets/logos/logo-horizontal-mono-dark.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      325,
+      86
+    ]
+  },
+  {
+    "path": "assets/logos/logo-wordmark-mono-dark.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      272,
+      92
+    ]
+  },
+  {
+    "path": "assets/logos/logo-stacked-mono-dark.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      270,
+      190
+    ]
+  },
+  {
+    "path": "assets/logos/logo-symbol-mono-dark.svg",
+    "category": "logos",
+    "name": "Berifors book and quill",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      80,
+      80
+    ]
+  },
+  {
+    "path": "assets/logos/logo-horizontal-reversed.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      325,
+      86
+    ]
+  },
+  {
+    "path": "assets/logos/logo-wordmark-reversed.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      272,
+      92
+    ]
+  },
+  {
+    "path": "assets/logos/logo-stacked-reversed.svg",
+    "category": "logos",
+    "name": "Berifors Redovisning AB",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      270,
+      190
+    ]
+  },
+  {
+    "path": "assets/logos/logo-symbol-reversed.svg",
+    "category": "logos",
+    "name": "Berifors book and quill",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      80,
+      80
+    ]
+  },
+  {
+    "path": "assets/logos/monogram.svg",
+    "category": "logos",
+    "name": "Berifors monogram",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      80,
+      80
+    ]
+  },
+  {
+    "path": "assets/logos/monogram-transparent.svg",
+    "category": "logos",
+    "name": "Berifors monogram",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      80,
+      80
+    ]
+  },
+  {
+    "path": "assets/favicon/favicon.svg",
+    "category": "favicon",
+    "name": "Berifors favicon",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      80,
+      80
+    ]
+  },
+  {
+    "path": "assets/social/avatar.svg",
+    "category": "social",
+    "name": "Berifors social avatar",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/illustrations/hero-botanical.svg",
+    "category": "illustrations",
+    "name": "Botanical sprig",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      220,
+      335
+    ]
+  },
+  {
+    "path": "assets/illustrations/hero-botanical-mono.svg",
+    "category": "illustrations",
+    "name": "Botanical sprig monochrome",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      220,
+      335
+    ]
+  },
+  {
+    "path": "assets/illustrations/heart-flourish.svg",
+    "category": "illustrations",
+    "name": "Botanical heart flourish",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      300,
+      90
+    ]
+  },
+  {
+    "path": "assets/illustrations/section-divider.svg",
+    "category": "illustrations",
+    "name": "Botanical section divider",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      240,
+      28
+    ]
+  },
+  {
+    "path": "assets/illustrations/leaf-pattern.svg",
+    "category": "illustrations",
+    "name": "Subtle botanical pattern",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      160,
+      160
+    ]
+  },
+  {
+    "path": "assets/icons/line/accounting.svg",
+    "category": "icons",
+    "name": "Accounting",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/accounting.svg",
+    "category": "icons",
+    "name": "Accounting",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/payroll.svg",
+    "category": "icons",
+    "name": "Payroll",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/payroll.svg",
+    "category": "icons",
+    "name": "Payroll",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/advisory.svg",
+    "category": "icons",
+    "name": "Advisory",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/advisory.svg",
+    "category": "icons",
+    "name": "Advisory",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/calculator.svg",
+    "category": "icons",
+    "name": "Calculator",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/calculator.svg",
+    "category": "icons",
+    "name": "Calculator",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/tax.svg",
+    "category": "icons",
+    "name": "Tax",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/tax.svg",
+    "category": "icons",
+    "name": "Tax",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/annual-report.svg",
+    "category": "icons",
+    "name": "Annual Report",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/annual-report.svg",
+    "category": "icons",
+    "name": "Annual Report",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/bookkeeping.svg",
+    "category": "icons",
+    "name": "Bookkeeping",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/bookkeeping.svg",
+    "category": "icons",
+    "name": "Bookkeeping",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/invoice.svg",
+    "category": "icons",
+    "name": "Invoice",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/invoice.svg",
+    "category": "icons",
+    "name": "Invoice",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/calendar.svg",
+    "category": "icons",
+    "name": "Calendar",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/calendar.svg",
+    "category": "icons",
+    "name": "Calendar",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/mail.svg",
+    "category": "icons",
+    "name": "Mail",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/mail.svg",
+    "category": "icons",
+    "name": "Mail",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/phone.svg",
+    "category": "icons",
+    "name": "Phone",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/phone.svg",
+    "category": "icons",
+    "name": "Phone",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/location.svg",
+    "category": "icons",
+    "name": "Location",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/location.svg",
+    "category": "icons",
+    "name": "Location",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/clock.svg",
+    "category": "icons",
+    "name": "Clock",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/clock.svg",
+    "category": "icons",
+    "name": "Clock",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/menu.svg",
+    "category": "icons",
+    "name": "Menu",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/menu.svg",
+    "category": "icons",
+    "name": "Menu",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/close.svg",
+    "category": "icons",
+    "name": "Close",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/close.svg",
+    "category": "icons",
+    "name": "Close",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/arrow-right.svg",
+    "category": "icons",
+    "name": "Arrow Right",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/arrow-right.svg",
+    "category": "icons",
+    "name": "Arrow Right",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/arrow-left.svg",
+    "category": "icons",
+    "name": "Arrow Left",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/arrow-left.svg",
+    "category": "icons",
+    "name": "Arrow Left",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/arrow-up.svg",
+    "category": "icons",
+    "name": "Arrow Up",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/arrow-up.svg",
+    "category": "icons",
+    "name": "Arrow Up",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/chevron-down.svg",
+    "category": "icons",
+    "name": "Chevron Down",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/chevron-down.svg",
+    "category": "icons",
+    "name": "Chevron Down",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/chevron-up.svg",
+    "category": "icons",
+    "name": "Chevron Up",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/chevron-up.svg",
+    "category": "icons",
+    "name": "Chevron Up",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/chevron-right.svg",
+    "category": "icons",
+    "name": "Chevron Right",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/chevron-right.svg",
+    "category": "icons",
+    "name": "Chevron Right",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/check.svg",
+    "category": "icons",
+    "name": "Check",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/check.svg",
+    "category": "icons",
+    "name": "Check",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/check-circle.svg",
+    "category": "icons",
+    "name": "Check Circle",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/check-circle.svg",
+    "category": "icons",
+    "name": "Check Circle",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/shield-check.svg",
+    "category": "icons",
+    "name": "Shield Check",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/shield-check.svg",
+    "category": "icons",
+    "name": "Shield Check",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/heart.svg",
+    "category": "icons",
+    "name": "Heart",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/heart.svg",
+    "category": "icons",
+    "name": "Heart",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/quality.svg",
+    "category": "icons",
+    "name": "Quality",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/quality.svg",
+    "category": "icons",
+    "name": "Quality",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/users.svg",
+    "category": "icons",
+    "name": "Users",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/users.svg",
+    "category": "icons",
+    "name": "Users",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/building.svg",
+    "category": "icons",
+    "name": "Building",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/building.svg",
+    "category": "icons",
+    "name": "Building",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/lock.svg",
+    "category": "icons",
+    "name": "Lock",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/lock.svg",
+    "category": "icons",
+    "name": "Lock",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/send.svg",
+    "category": "icons",
+    "name": "Send",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/send.svg",
+    "category": "icons",
+    "name": "Send",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/external-link.svg",
+    "category": "icons",
+    "name": "External Link",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/external-link.svg",
+    "category": "icons",
+    "name": "External Link",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/download.svg",
+    "category": "icons",
+    "name": "Download",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/download.svg",
+    "category": "icons",
+    "name": "Download",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/info.svg",
+    "category": "icons",
+    "name": "Info",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/info.svg",
+    "category": "icons",
+    "name": "Info",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/alert.svg",
+    "category": "icons",
+    "name": "Alert",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/alert.svg",
+    "category": "icons",
+    "name": "Alert",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/search.svg",
+    "category": "icons",
+    "name": "Search",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/search.svg",
+    "category": "icons",
+    "name": "Search",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/plus.svg",
+    "category": "icons",
+    "name": "Plus",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/plus.svg",
+    "category": "icons",
+    "name": "Plus",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/minus.svg",
+    "category": "icons",
+    "name": "Minus",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/minus.svg",
+    "category": "icons",
+    "name": "Minus",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/globe.svg",
+    "category": "icons",
+    "name": "Globe",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/globe.svg",
+    "category": "icons",
+    "name": "Globe",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/linkedin.svg",
+    "category": "icons",
+    "name": "Linkedin",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/linkedin.svg",
+    "category": "icons",
+    "name": "Linkedin",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/facebook.svg",
+    "category": "icons",
+    "name": "Facebook",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/facebook.svg",
+    "category": "icons",
+    "name": "Facebook",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/instagram.svg",
+    "category": "icons",
+    "name": "Instagram",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/instagram.svg",
+    "category": "icons",
+    "name": "Instagram",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/file.svg",
+    "category": "icons",
+    "name": "File",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/file.svg",
+    "category": "icons",
+    "name": "File",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/line/home.svg",
+    "category": "icons",
+    "name": "Home",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/copper/home.svg",
+    "category": "icons",
+    "name": "Home",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      24,
+      24
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/accounting.svg",
+    "category": "icons",
+    "name": "Accounting icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/payroll.svg",
+    "category": "icons",
+    "name": "Payroll icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/advisory.svg",
+    "category": "icons",
+    "name": "Advisory icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/calculator.svg",
+    "category": "icons",
+    "name": "Calculator icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/tax.svg",
+    "category": "icons",
+    "name": "Tax icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/annual-report.svg",
+    "category": "icons",
+    "name": "Annual Report icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/bookkeeping.svg",
+    "category": "icons",
+    "name": "Bookkeeping icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/invoice.svg",
+    "category": "icons",
+    "name": "Invoice icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/shield-check.svg",
+    "category": "icons",
+    "name": "Shield Check icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/heart.svg",
+    "category": "icons",
+    "name": "Heart icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/icons/tiles/quality.svg",
+    "category": "icons",
+    "name": "Quality icon tile",
+    "decorative": true,
+    "viewBox": [
+      0,
+      0,
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/menu-default.svg",
+    "category": "buttons",
+    "name": "Menu default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/menu-hover.svg",
+    "category": "buttons",
+    "name": "Menu hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/menu-active.svg",
+    "category": "buttons",
+    "name": "Menu active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/close-default.svg",
+    "category": "buttons",
+    "name": "Close default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/close-hover.svg",
+    "category": "buttons",
+    "name": "Close hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/close-active.svg",
+    "category": "buttons",
+    "name": "Close active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-right-default.svg",
+    "category": "buttons",
+    "name": "Arrow-Right default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-right-hover.svg",
+    "category": "buttons",
+    "name": "Arrow-Right hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-right-active.svg",
+    "category": "buttons",
+    "name": "Arrow-Right active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-left-default.svg",
+    "category": "buttons",
+    "name": "Arrow-Left default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-left-hover.svg",
+    "category": "buttons",
+    "name": "Arrow-Left hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-left-active.svg",
+    "category": "buttons",
+    "name": "Arrow-Left active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-up-default.svg",
+    "category": "buttons",
+    "name": "Arrow-Up default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-up-hover.svg",
+    "category": "buttons",
+    "name": "Arrow-Up hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/arrow-up-active.svg",
+    "category": "buttons",
+    "name": "Arrow-Up active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/chevron-down-default.svg",
+    "category": "buttons",
+    "name": "Chevron-Down default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/chevron-down-hover.svg",
+    "category": "buttons",
+    "name": "Chevron-Down hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/chevron-down-active.svg",
+    "category": "buttons",
+    "name": "Chevron-Down active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/chevron-up-default.svg",
+    "category": "buttons",
+    "name": "Chevron-Up default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/chevron-up-hover.svg",
+    "category": "buttons",
+    "name": "Chevron-Up hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/chevron-up-active.svg",
+    "category": "buttons",
+    "name": "Chevron-Up active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/mail-default.svg",
+    "category": "buttons",
+    "name": "Mail default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/mail-hover.svg",
+    "category": "buttons",
+    "name": "Mail hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/mail-active.svg",
+    "category": "buttons",
+    "name": "Mail active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/phone-default.svg",
+    "category": "buttons",
+    "name": "Phone default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/phone-hover.svg",
+    "category": "buttons",
+    "name": "Phone hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/phone-active.svg",
+    "category": "buttons",
+    "name": "Phone active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/calendar-default.svg",
+    "category": "buttons",
+    "name": "Calendar default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/calendar-hover.svg",
+    "category": "buttons",
+    "name": "Calendar hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/calendar-active.svg",
+    "category": "buttons",
+    "name": "Calendar active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/search-default.svg",
+    "category": "buttons",
+    "name": "Search default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/search-hover.svg",
+    "category": "buttons",
+    "name": "Search hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/search-active.svg",
+    "category": "buttons",
+    "name": "Search active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/external-link-default.svg",
+    "category": "buttons",
+    "name": "External-Link default button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/external-link-hover.svg",
+    "category": "buttons",
+    "name": "External-Link hover button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/icon/external-link-active.svg",
+    "category": "buttons",
+    "name": "External-Link active button artwork",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      44,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/contact-default.svg",
+    "category": "buttons",
+    "name": "Kontakta oss – default",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      120,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/contact-hover.svg",
+    "category": "buttons",
+    "name": "Kontakta oss – hover",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      120,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/contact-active.svg",
+    "category": "buttons",
+    "name": "Kontakta oss – active",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      120,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/contact-focus.svg",
+    "category": "buttons",
+    "name": "Kontakta oss – focus",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      120,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/contact-disabled.svg",
+    "category": "buttons",
+    "name": "Kontakta oss – disabled",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      120,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/book-meeting-default.svg",
+    "category": "buttons",
+    "name": "Boka ett möte – default",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      125,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/book-meeting-hover.svg",
+    "category": "buttons",
+    "name": "Boka ett möte – hover",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      125,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/book-meeting-active.svg",
+    "category": "buttons",
+    "name": "Boka ett möte – active",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      125,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/book-meeting-focus.svg",
+    "category": "buttons",
+    "name": "Boka ett möte – focus",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      125,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/book-meeting-disabled.svg",
+    "category": "buttons",
+    "name": "Boka ett möte – disabled",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      125,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/services-default.svg",
+    "category": "buttons",
+    "name": "Våra tjänster – default",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      118,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/services-hover.svg",
+    "category": "buttons",
+    "name": "Våra tjänster – hover",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      118,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/services-active.svg",
+    "category": "buttons",
+    "name": "Våra tjänster – active",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      118,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/services-focus.svg",
+    "category": "buttons",
+    "name": "Våra tjänster – focus",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      118,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/services-disabled.svg",
+    "category": "buttons",
+    "name": "Våra tjänster – disabled",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      118,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/read-more-default.svg",
+    "category": "buttons",
+    "name": "Läs mer – default",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      110,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/read-more-hover.svg",
+    "category": "buttons",
+    "name": "Läs mer – hover",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      110,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/read-more-active.svg",
+    "category": "buttons",
+    "name": "Läs mer – active",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      110,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/read-more-focus.svg",
+    "category": "buttons",
+    "name": "Läs mer – focus",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      110,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/read-more-disabled.svg",
+    "category": "buttons",
+    "name": "Läs mer – disabled",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      110,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/send-message-default.svg",
+    "category": "buttons",
+    "name": "Skicka meddelande – default",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      163,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/send-message-hover.svg",
+    "category": "buttons",
+    "name": "Skicka meddelande – hover",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      163,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/send-message-active.svg",
+    "category": "buttons",
+    "name": "Skicka meddelande – active",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      163,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/send-message-focus.svg",
+    "category": "buttons",
+    "name": "Skicka meddelande – focus",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      163,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/send-message-disabled.svg",
+    "category": "buttons",
+    "name": "Skicka meddelande – disabled",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      163,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/learn-more-default.svg",
+    "category": "buttons",
+    "name": "Läs mer – default",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      86,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/learn-more-hover.svg",
+    "category": "buttons",
+    "name": "Läs mer – hover",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      86,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/learn-more-active.svg",
+    "category": "buttons",
+    "name": "Läs mer – active",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      86,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/learn-more-focus.svg",
+    "category": "buttons",
+    "name": "Läs mer – focus",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      86,
+      44
+    ]
+  },
+  {
+    "path": "assets/buttons/labeled/learn-more-disabled.svg",
+    "category": "buttons",
+    "name": "Läs mer – disabled",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      86,
+      44
+    ]
+  },
+  {
+    "path": "assets/social/og-cover.svg",
+    "category": "social",
+    "name": "Berifors Redovisning AB social sharing cover",
+    "decorative": false,
+    "viewBox": [
+      0,
+      0,
+      1200,
+      630
+    ]
+  },
+  {
+    "path": "assets/favicon/apple-touch-icon.png",
+    "category": "favicon",
+    "name": "Apple Touch Icon",
+    "format": "png",
+    "dimensions": [
+      180,
+      180
+    ]
+  },
+  {
+    "path": "assets/favicon/favicon-16.png",
+    "category": "favicon",
+    "name": "Favicon 16",
+    "format": "png",
+    "dimensions": [
+      16,
+      16
+    ]
+  },
+  {
+    "path": "assets/favicon/favicon-32.png",
+    "category": "favicon",
+    "name": "Favicon 32",
+    "format": "png",
+    "dimensions": [
+      32,
+      32
+    ]
+  },
+  {
+    "path": "assets/favicon/favicon.ico",
+    "category": "favicon",
+    "name": "Favicon",
+    "format": "ico",
+    "dimensions": [
+      48,
+      48
+    ]
+  },
+  {
+    "path": "assets/favicon/icon-192.png",
+    "category": "favicon",
+    "name": "Icon 192",
+    "format": "png",
+    "dimensions": [
+      192,
+      192
+    ]
+  },
+  {
+    "path": "assets/favicon/icon-512.png",
+    "category": "favicon",
+    "name": "Icon 512",
+    "format": "png",
+    "dimensions": [
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/reference/original-brand-illustration.jpg",
+    "category": "reference",
+    "name": "Original Brand Illustration",
+    "format": "jpg",
+    "dimensions": [
+      1152,
+      1536
+    ]
+  },
+  {
+    "path": "assets/social/avatar.png",
+    "category": "social",
+    "name": "Avatar",
+    "format": "png",
+    "dimensions": [
+      512,
+      512
+    ]
+  },
+  {
+    "path": "assets/social/og-cover.png",
+    "category": "social",
+    "name": "Og Cover",
+    "format": "png",
+    "dimensions": [
+      1200,
+      630
+    ]
+  }
+]
