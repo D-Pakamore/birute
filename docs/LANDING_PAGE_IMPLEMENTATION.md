@@ -87,46 +87,48 @@ Keep Swedish HTML as the accessible, indexable no-JavaScript fallback, synchroni
 
 ## 9. Canonical content catalogue
 
+**Copy review (2026-12-02):** Swedish, Lithuanian and English wording proofread against the two client profiles; this catalogue is synchronized with the current canonical implementation. The approved Swedish hero wording and all shared business details are unchanged. Final client approval remains pending.
+
 Use the following flat dot keys (or equivalent consistently nested structure); every row maps to the same key in all three languages. Shared data is listed below, so do not duplicate it inside each locale. Swedish is source language; labels and grouping are website adaptations. Existing Swedish hero wording is unchanged. The English/Lithuanian translations and lightly edited Swedish profile copy should be reviewed by client before publication. Use full UTF-8, no ASCII substitutions. Preserve Swedish source professional name, not a reconstructed Lithuanian spelling.
 
 | Key | sv | lt | en |
 |---|---|---|---|
-| meta.title | Berifors Redovisning AB — Din personliga redovisningsbyrå | Berifors Redovisning AB — Asmeninės apskaitos paslaugos | Berifors Redovisning AB — Your personal accounting firm |
-| meta.description | Personlig redovisning med omtanke, engagemang och kvalitet. Trygg ekonomi. Mer tid för ditt företag. | Asmeninės apskaitos paslaugos su rūpesčiu, atsidavimu ir dėmesiu kokybei. Patikimi finansai. Daugiau laiko jūsų verslui. | Personal accounting with care, dedication and quality. Financial peace of mind. More time for your business. |
+| meta.title | Berifors Redovisning AB — Din personliga redovisningsbyrå | Berifors Redovisning AB — Individualiai pritaikytos apskaitos paslaugos | Berifors Redovisning AB — Your personal accounting firm |
+| meta.description | Personlig redovisning med omtanke, engagemang och kvalitet. Trygg ekonomi. Mer tid för ditt företag. | Individualiai pritaikytos apskaitos paslaugos, teikiamos rūpestingai, atsakingai ir kokybiškai. Patikimi finansai. Daugiau laiko jūsų verslui. | Personalised accounting services delivered with care, dedication and a focus on quality. Financial peace of mind. More time for your business. |
 | a11y.skip | Hoppa till innehåll | Pereiti prie turinio | Skip to content |
 | a11y.mainNav | Huvudnavigation | Pagrindinė navigacija | Main navigation |
-| a11y.footerNav | Sidfotens navigation | Poraštės navigacija | Footer navigation |
+| a11y.footerNav | Sidfotens navigation | Naršymas puslapio apačioje | Footer navigation |
 | a11y.home | Berifors Redovisning AB — till toppen | Berifors Redovisning AB — į puslapio pradžią | Berifors Redovisning AB — back to top |
-| a11y.menuOpen | Öppna meny | Atverti meniu | Open menu |
+| a11y.menuOpen | Öppna meny | Atidaryti meniu | Open menu |
 | a11y.menuClose | Stäng meny | Uždaryti meniu | Close menu |
 | a11y.language | Välj språk | Pasirinkti kalbą | Choose language |
 | nav.services | Tjänster | Paslaugos | Services |
 | nav.about | Om oss | Apie mus | About us |
 | nav.contact | Kontakta oss | Susisiekite | Contact us |
-| hero.eyebrow | DIN PERSONLIGA REDOVISNINGSBYRÅ | JŪSŲ ASMENINĖ APSKAITOS ĮMONĖ | YOUR PERSONAL ACCOUNTING FIRM |
+| hero.eyebrow | DIN PERSONLIGA REDOVISNINGSBYRÅ | JŪSŲ APSKAITOS PARTNERIS | YOUR PERSONAL ACCOUNTING FIRM |
 | hero.title | Trygg ekonomi. | Patikimi finansai. | Financial peace of mind. |
 | hero.titleEm | Mer tid för ditt företag. | Daugiau laiko jūsų verslui. | More time for your business. |
-| hero.lead | Personlig redovisning med omtanke, engagemang och kvalitet. | Asmeninės apskaitos paslaugos su rūpesčiu, atsidavimu ir dėmesiu kokybei. | Personal accounting with care, dedication and quality. |
-| hero.book | Boka ett möte | Susitarkime dėl susitikimo | Book a meeting |
+| hero.lead | Personlig redovisning med omtanke, engagemang och kvalitet. | Individualiai pritaikytos apskaitos paslaugos, teikiamos rūpestingai, atsakingai ir kokybiškai. | Personalised accounting services delivered with care, dedication and a focus on quality. |
+| hero.book | Boka ett möte | Susitarti dėl susitikimo | Book a meeting |
 | hero.services | Våra tjänster | Mūsų paslaugos | Our services |
 | services.heading | Vi hjälper dig med | Kuo galime jums padėti | How we can help |
-| services.intro | Personlig och professionell service med fokus på kvalitet, främst för små och medelstora företag. | Asmeninės ir profesionalios paslaugos, daug dėmesio skiriant kokybei, pirmiausia mažoms ir vidutinėms įmonėms. | Personal, professional service with a focus on quality, primarily for small and medium-sized businesses. |
-| services.accounting.title | Redovisning och rapportering | Apskaita ir ataskaitos | Accounting and reporting |
-| services.accounting.item1 | Bokföring och redovisning | Buhalterinė ir finansinė apskaita | Bookkeeping and accounting |
+| services.intro | Personlig och professionell service med fokus på kvalitet för framför allt små och medelstora företag. | Individualiai pritaikytos profesionalios paslaugos, daug dėmesio skiriant kokybei. Jos skirtos pirmiausia mažoms ir vidutinėms įmonėms. | Personalised, professional services with a focus on quality, primarily for small and medium-sized businesses. |
+| services.accounting.title | Redovisning och rapportering | Apskaita ir finansinės ataskaitos | Accounting and reporting |
+| services.accounting.item1 | Bokföring och redovisning | Buhalterinės apskaitos tvarkymas | Bookkeeping and accounting |
 | services.accounting.item2 | Ekonomisk rapportering | Finansinių ataskaitų rengimas | Financial reporting |
-| services.tax.title | Moms och deklarationer | PVM ir deklaracijos | VAT and declarations |
-| services.tax.item1 | Moms- och arbetsgivaredeklarationer | PVM ir darbdavio deklaracijos | VAT and employer declarations |
+| services.tax.title | Moms och deklarationer | PVM ir deklaracijos | VAT and tax returns |
+| services.tax.item1 | Moms- och arbetsgivaredeklarationer | PVM ir darbdavio mokesčių deklaracijos | VAT and employer tax returns |
 | services.control.title | Ekonomistyrning och internkontroll | Finansų valdymas ir vidaus kontrolė | Financial management and internal control |
 | services.control.item1 | Ekonomistyrning | Finansų valdymas | Financial management |
 | services.control.item2 | Internkontroll och riskhantering | Vidaus kontrolė ir rizikos valdymas | Internal control and risk management |
-| services.software | Systemkompetens | Darbas su apskaitos sistemomis | Software skills |
-| about.heading | Ekonomi med omtanke. | Finansai su rūpesčiu. | Finance with care. |
-| about.intro | Berifors Redovisning AB är ett nystartat företag som hjälper företag att effektivisera sin ekonomi genom personlig och professionell service med fokus på kvalitet, främst inriktat på små och medelstora företag. | Berifors Redovisning AB – naujai įsteigta įmonė, padedanti verslui efektyviau valdyti finansus teikiant asmenines ir profesionalias paslaugas, daug dėmesio skiriant kokybei. Pirmiausia dirbame su mažomis ir vidutinėmis įmonėmis. | Berifors Redovisning AB is a newly established firm helping businesses streamline their finances through personal, professional service focused on quality, primarily serving small and medium-sized businesses. |
-| about.role | Affärsinriktad redovisningsekonom | Į verslą orientuota apskaitos specialistė | Business-oriented accounting professional |
-| about.summary | Som nystartad företagare inom redovisning och ekonomi är jag entusiastisk och motiverad att använda mina akademiska kunskaper, färdigheter och erfarenheter för att bidra till effektiva ekonomiska processer samt stödja kundens mål och tillväxt. | Kaip neseniai veiklą pradėjusi apskaitos ir finansų srities verslininkė, esu entuziastinga ir motyvuota pritaikyti akademines žinias, įgūdžius ir patirtį, kad padėčiau užtikrinti veiksmingus finansinius procesus bei prisidėčiau prie klientų tikslų įgyvendinimo ir augimo. | As a new business owner in accounting and finance, I am enthusiastic and motivated to apply my academic knowledge, skills and experience to help create efficient financial processes and support clients’ goals and growth. |
+| services.software | Systemkompetens | Darbas su apskaitos programomis | Software proficiency |
+| about.heading | Ekonomi med omtanke. | Dėmesys jūsų finansams. | Finance with a personal touch. |
+| about.intro | Berifors Redovisning AB är en nystartad redovisningsbyrå som hjälper främst små och medelstora företag att effektivisera sin ekonomihantering genom personlig och professionell service med fokus på kvalitet. | Berifors Redovisning AB – naujai įsteigta apskaitos įmonė, padedanti verslui efektyviau tvarkyti finansus. Teikiame profesionalias, individualiai pritaikytas paslaugas, daug dėmesio skiriame kokybei ir daugiausia dirbame su mažomis bei vidutinėmis įmonėmis. | Berifors Redovisning AB is a newly established accounting firm helping primarily small and medium-sized businesses manage their finances more efficiently through personalised, professional service with a focus on quality. |
+| about.role | Affärsinriktad redovisningsekonom | Į verslo poreikius orientuota apskaitos specialistė | Business-focused accounting professional |
+| about.summary | Jag har nyligen startat eget inom redovisning och ekonomi och vill använda mina akademiska kunskaper, färdigheter och erfarenheter för att bidra till effektiva ekonomiska processer och stödja mina kunders mål och tillväxt. | Neseniai pradėjau savarankišką veiklą apskaitos ir finansų srityje. Noriu pritaikyti akademines žinias, įgūdžius ir patirtį, kad padėčiau klientams efektyviau tvarkyti finansus, siekti užsibrėžtų tikslų ir augti. | Having recently started my own business in accounting and finance, I am keen to put my academic knowledge, skills and experience to work, helping clients improve their financial processes, achieve their goals and grow. |
 | about.skills | Färdigheter | Įgūdžiai | Skills |
 | about.skill1 | Analytiska färdigheter | Analitiniai įgūdžiai | Analytical skills |
-| about.skill2 | Detaljorientering | Atidumas detalėms | Attention to detail |
+| about.skill2 | Noggrannhet | Kruopštumas | Attention to detail |
 | about.skill3 | Kommunikation | Bendravimas | Communication |
 | about.skill4 | Problemlösning | Problemų sprendimas | Problem-solving |
 | values.heading | Våra värderingar | Mūsų vertybės | Our values |
@@ -134,10 +136,10 @@ Use the following flat dot keys (or equivalent consistently nested structure); e
 | values.care | Omtanke | Rūpestis | Care |
 | values.quality | Kvalitet | Kokybė | Quality |
 | contact.heading | Kontakta oss | Susisiekite su mumis | Contact us |
-| contact.invitation | Tack för att du överväger mina redovisningstjänster! Jag ser fram emot möjligheten att arbeta med dig och hjälpa dig att skapa klarhet, stabilitet och struktur i din företagsekonomi. | Dėkoju, kad svarstote galimybę pasinaudoti mano apskaitos paslaugomis! Laukiu galimybės dirbti su jumis ir padėti užtikrinti aiškumą, stabilumą bei tvarką jūsų įmonės finansuose. | Thank you for considering my accounting services! I look forward to the opportunity to work with you and help bring clarity, stability and structure to your business finances. |
+| contact.invitation | Tack för att du överväger att anlita mig! Jag ser fram emot möjligheten att arbeta med dig och hjälpa dig att skapa klarhet, stabilitet och struktur i företagets ekonomi. | Dėkoju, kad svarstote galimybę pasinaudoti mano apskaitos paslaugomis! Tikiuosi, kad turėsime galimybę bendradarbiauti ir kartu užtikrinti daugiau aiškumo, stabilumo bei tvarkos jūsų įmonės finansuose. | Thank you for considering my accounting services! I look forward to the opportunity to work with you and help bring clarity, stability and structure to your business finances. |
 | contact.phoneLabel | Telefon | Telefonas | Phone |
 | contact.emailLabel | E-post | El. paštas | Email |
-| contact.addressLabel | Besöksadress | Biuro adresas | Visiting address |
+| contact.addressLabel | Besöksadress | Adresas | Office address |
 | footer.rights | Alla rättigheter förbehållna. | Visos teisės saugomos. | All rights reserved. |
 
 ### Shared fields
