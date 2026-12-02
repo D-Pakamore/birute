@@ -1,20 +1,38 @@
 # Berifors Redovisning AB
 
-Static Swedish single-page website. Project preparation and design documentation are complete; implementation has not started. `index.html`, `css/style.css` and `js/main.js` are intentionally empty. No form, backend, database, build tooling or dependencies.
+Static Swedish one-page website for Berifors Redovisning AB. Version 1 is plain HTML, CSS and vanilla JavaScript — no form, backend, database, build tooling or npm dependencies.
+
+## Current status
+
+The **header/navigation and hero** are implemented per [docs/HERO_IMPLEMENTATION.md](docs/HERO_IMPLEMENTATION.md) and the approved mockup [docs/references/hero-approved.png](docs/references/hero-approved.png). Remaining landing-page sections (services, about, contact, footer) wait for review of this milestone. See [docs/HERO_IMPLEMENTATION_REPORT.md](docs/HERO_IMPLEMENTATION_REPORT.md).
+
+Nav and hero CTAs are visual placeholders until verified destinations and contact details are supplied.
+
+## Run locally
+
+Any static file server from the repository root works, for example:
+
+```bash
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Open `http://127.0.0.1:8765/`.
 
 ## Design reference
 
-Read [Website design specification](docs/DESIGN.md) before implementation. For the newly approved hero and navigation, follow [Hero implementation brief](docs/HERO_IMPLEMENTATION.md) and [approved desktop mockup](docs/references/hero-approved.png). This brief supersedes the earlier hero in the asset preview. It documents the approved direction, palette, typography, spacing, responsive layout, component states, SVG asset mapping and version 1 constraints. The asset pack's [preview](berifors-assets/preview.html) is a visual specimen, not the production website; its form is excluded from version 1.
+1. [Hero implementation brief](docs/HERO_IMPLEMENTATION.md) and [approved hero screenshot](docs/references/hero-approved.png)
+2. [Website design specification](docs/DESIGN.md)
+3. [Design tokens](berifors-assets/design/tokens.css)
+4. [Asset pack README](berifors-assets/README.md)
+
+The asset pack’s [preview](berifors-assets/preview.html) is a visual specimen, not the production page.
 
 ## Structure
 
-- `index.html` — future landing page.
-- `css/style.css` — future website stylesheet.
-- `js/main.js` — future website interactions.
-- `docs/DESIGN.md` — project-level design specification.
-- `docs/HERO_IMPLEMENTATION.md` — approved hero/navigation design and implementation acceptance criteria.
-- `docs/references/hero-approved.png` — exact approved desktop hero image (documentation only).
-- `berifors-assets/` — complete extracted brand asset pack, including SVGs, [design tokens](berifors-assets/design/tokens.css), documentation and original asset preview.
-- `berifors-assets.zip` — original archive, retained unchanged.
-
-See [asset usage instructions](berifors-assets/README.md) and [asset inventory](berifors-assets/design/asset-inventory.md). Do not publish the reference gallery or archive as part of the production page unnecessarily.
+- `index.html` — landing page (header + hero)
+- `css/style.css` — website stylesheet
+- `js/main.js` — mobile menu interactions
+- `fonts/` — locally hosted Playfair Display and Inter (OFL)
+- `docs/` — design specs and implementation report
+- `berifors-assets/` — brand assets and tokens
+- `berifors-assets.zip` — original archive, retained unchanged
