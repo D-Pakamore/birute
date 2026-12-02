@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="sv" class="no-js">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title data-i18n="meta.title">Berifors Redovisning AB — Din personliga redovisningsbyrå</title>
+    <meta
+      name="description"
+      data-i18n-content="meta.description"
+      content="Personlig redovisning med omtanke, engagemang och kvalitet. Trygg ekonomi. Mer tid för ditt företag."
+    />
+    <link rel="icon" href="berifors-assets/assets/favicon/favicon.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="berifors-assets/assets/favicon/favicon.ico" />
+    <link rel="apple-touch-icon" href="berifors-assets/assets/favicon/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/style.css?v=20261202-clean1" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main" data-i18n="a11y.skip">Hoppa till innehåll</a>
+
+    <header class="site-header" id="top">
+      <div class="site-header__inner">
+        <a
+          class="site-logo"
+          href="#top"
+          data-i18n-aria-label="a11y.home"
+          aria-label="Berifors Redovisning AB — till toppen"
+        >
+          <img
+            src="berifors-assets/assets/logos/logo-wordmark-primary.svg"
+            alt="Berifors Redovisning AB"
+            data-shared-alt="company.name"
+            width="272"
+            height="92"
+            decoding="async"
+          />
+        </a>
+
+        <div class="site-header__toolbar">
+          <button
+            class="menu-toggle"
+            type="button"
+            id="menu-toggle"
+            aria-controls="site-nav"
+            aria-expanded="false"
+            hidden
+          >
+            <img
+              class="menu-toggle__icon menu-toggle__icon--open"
+              src="berifors-assets/assets/icons/copper/menu.svg"
+              alt=""
+              width="24"
+              height="24"
+              decoding="async"
+            />
+            <img
+              class="menu-toggle__icon menu-toggle__icon--close"
+              src="berifors-assets/assets/icons/copper/close.svg"
+              alt=""
+              width="24"
+              height="24"
+              decoding="async"
+              hidden
+            />
+            <span class="visually-hidden" data-menu-label data-i18n="a11y.menuOpen">Öppna meny</span>
+          </button>
+        </div>
+
+        <nav class="site-nav" id="site-nav" data-i18n-aria-label="a11y.mainNav" aria-label="Huvudnavigation">
+          <ul class="site-nav__list">
+            <li>
+              <a class="site-nav__link" href="#services" data-i18n="nav.services">Tjänster</a>
+            </li>
+            <li>
+              <a class="site-nav__link" href="#about" data-i18n="nav.about">Om oss</a>
+            </li>
+            <li>
+              <a class="site-nav__cta btn btn--primary" href="#contact" data-i18n="nav.contact"
+                >Kontakta oss</a
+              >
+            </li>
+          </ul>
+
+          <div
+            class="lang-switch"
+            id="lang-switch"
+            role="group"
+            data-i18n-aria-label="a11y.language"
+            aria-label="Välj språk"
+            hidden
+          >
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="lt"
+              lang="lt"
+              aria-pressed="false"
+              aria-label="Lietuvių (LT)"
+            >
+              LT
+            </button>
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="en"
+              lang="en"
+              aria-pressed="false"
+              aria-label="English (EN)"
+            >
+              EN
+            </button>
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-lang="sv"
+              lang="sv"
+              aria-pressed="true"
+              aria-label="Svenska (SE)"
+            >
+              SE
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero__inner">
+          <div class="hero__copy">
+            <p class="hero__eyebrow">
+              <span data-i18n="hero.eyebrow">DIN PERSONLIGA REDOVISNINGSBYRÅ</span>
+            </p>
+            <h1 id="hero-heading" class="hero__title">
+              <span data-i18n="hero.title">Trygg ekonomi.</span>
+              <em data-i18n="hero.titleEm">Mer tid för ditt företag.</em>
+            </h1>
+            <p class="hero__lead" data-i18n="hero.lead">
+              Personlig redovisning med omtanke, engagemang och kvalitet.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#contact" data-i18n="hero.book">Boka ett möte</a>
+              <a class="btn btn--secondary" href="#services" data-i18n="hero.services">Våra tjänster</a>
+            </div>
+          </div>
+          <div class="hero__media">
+            <img
+              class="hero__artwork"
+              src="berifors-assets/assets/illustrations/hero-original-artwork.webp"
+              alt=""
+              width="835"
+              height="740"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section class="services" id="services" aria-labelledby="services-heading">
+        <div class="section-inner">
+          <header class="section-header">
+            <h2 id="services-heading" data-i18n="services.heading">Vi hjälper dig med</h2>
+            <p class="section-intro" data-i18n="services.intro">
+              Personlig och professionell service med fokus på kvalitet för framför allt små och medelstora företag.
+            </p>
+          </header>
+
+          <ul class="service-cards">
+            <li class="service-card">
+              <img
+                class="service-card__icon"
+                src="berifors-assets/assets/icons/tiles/accounting.svg"
+                alt=""
+                width="48"
+                height="48"
+                decoding="async"
+              />
+              <h3 data-i18n="services.accounting.title">Redovisning och rapportering</h3>
+              <ul class="service-card__list">
+                <li data-i18n="services.accounting.item1">Bokföring och redovisning</li>
+                <li data-i18n="services.accounting.item2">Ekonomisk rapportering</li>
+              </ul>
+            </li>
+            <li class="service-card">
+              <img
+                class="service-card__icon"
+                src="berifors-assets/assets/icons/tiles/tax.svg"
+                alt=""
+                width="48"
+                height="48"
+                decoding="async"
+              />
+              <h3 data-i18n="services.tax.title">Moms och deklarationer</h3>
+              <ul class="service-card__list">
+                <li data-i18n="services.tax.item1">Moms- och arbetsgivaredeklarationer</li>
+              </ul>
+            </li>
+            <li class="service-card">
+              <img
+                class="service-card__icon"
+                src="berifors-assets/assets/icons/tiles/shield-check.svg"
+                alt=""
+                width="48"
+                height="48"
+                decoding="async"
+              />
+              <h3 data-i18n="services.control.title">Ekonomistyrning och internkontroll</h3>
+              <ul class="service-card__list">
+                <li data-i18n="services.control.item1">Ekonomistyrning</li>
+                <li data-i18n="services.control.item2">Internkontroll och riskhantering</li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="software-strip">
+            <h3 class="software-strip__heading" data-i18n="services.software">Systemkompetens</h3>
+            <ul class="software-strip__list" data-shared-list="software.names">
+              <li>Visma Spcs</li>
+              <li>Visma eEkonomi</li>
+              <li>Pyramid</li>
+              <li>Fortnox</li>
+              <li>Excel</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="about" id="about" aria-labelledby="about-heading">
+        <div class="section-inner about__inner">
+          <div class="about__copy">
+            <h2 id="about-heading" data-i18n="about.heading">Ekonomi med omtanke.</h2>
+            <p class="about__intro" data-i18n="about.intro">
+              Berifors Redovisning AB är en nystartad redovisningsbyrå som hjälper främst små och medelstora företag att effektivisera sin ekonomihantering genom personlig och professionell service med fokus på kvalitet.
+            </p>
+            <p class="about__founder" data-shared="founder.name">Birute Sofia Baniene</p>
+            <p class="about__role" data-i18n="about.role">Affärsinriktad redovisningsekonom</p>
+            <p class="about__summary" data-i18n="about.summary">
+              Jag har nyligen startat eget inom redovisning och ekonomi och vill använda mina akademiska kunskaper, färdigheter och erfarenheter för att bidra till effektiva ekonomiska processer och stödja mina kunders mål och tillväxt.
+            </p>
+          </div>
+
+          <aside class="about__aside">
+            <img
+              class="about__flourish"
+              src="berifors-assets/assets/illustrations/heart-flourish.svg"
+              alt=""
+              width="120"
+              height="48"
+              decoding="async"
+            />
+            <h3 class="about__aside-heading" data-i18n="about.skills">Färdigheter</h3>
+            <ul class="skill-list">
+              <li data-i18n="about.skill1">Analytiska färdigheter</li>
+              <li data-i18n="about.skill2">Noggrannhet</li>
+              <li data-i18n="about.skill3">Kommunikation</li>
+              <li data-i18n="about.skill4">Problemlösning</li>
+            </ul>
+            <h3 class="about__aside-heading" data-i18n="values.heading">Våra värderingar</h3>
+            <ul class="values-list">
+              <li data-i18n="values.trust">Trygghet</li>
+              <li data-i18n="values.care">Omtanke</li>
+              <li data-i18n="values.quality">Kvalitet</li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="contact" id="contact" aria-labelledby="contact-heading">
+        <div class="section-inner contact__inner">
+          <div class="contact__copy">
+            <h2 id="contact-heading" data-i18n="contact.heading">Kontakta oss</h2>
+            <p class="contact__invitation" data-i18n="contact.invitation">
+              Tack för att du överväger att anlita mig! Jag ser fram emot möjligheten att arbeta med dig och hjälpa dig att skapa klarhet, stabilitet och struktur i företagets ekonomi.
+            </p>
+          </div>
+
+          <div class="contact-panel">
+            <div class="contact-row">
+              <img
+                src="berifors-assets/assets/icons/copper/phone.svg"
+                alt=""
+                width="24"
+                height="24"
+                decoding="async"
+              />
+              <div class="contact-row__body">
+                <span class="contact-row__label" data-i18n="contact.phoneLabel">Telefon</span>
+                <a
+                  class="contact-row__value"
+                  data-shared-href="contact.phoneHref"
+                  data-shared="contact.phoneDisplay"
+                  href="tel:+46700963393"
+                  >070 096 3393</a
+                >
+              </div>
+            </div>
+            <div class="contact-row">
+              <img
+                src="berifors-assets/assets/icons/copper/mail.svg"
+                alt=""
+                width="24"
+                height="24"
+                decoding="async"
+              />
+              <div class="contact-row__body">
+                <span class="contact-row__label" data-i18n="contact.emailLabel">E-post</span>
+                <a
+                  class="contact-row__value contact-row__value--email"
+                  data-shared-href="contact.emailHref"
+                  data-shared="contact.email"
+                  href="mailto:birute.sofia@beriforsredovisning.se"
+                  >birute.sofia@beriforsredovisning.se</a
+                >
+              </div>
+            </div>
+            <div class="contact-row">
+              <img
+                src="berifors-assets/assets/icons/copper/location.svg"
+                alt=""
+                width="24"
+                height="24"
+                decoding="async"
+              />
+              <div class="contact-row__body">
+                <span class="contact-row__label" data-i18n="contact.addressLabel">Besöksadress</span>
+                <address class="contact-row__value contact-address" data-shared-address="contact.addressLines">
+                  <span>Låsfjädersgatan 11</span>
+                  <span>Hackefors</span>
+                  <span>589 41 Linköping</span>
+                </address>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-inner site-footer__inner">
+        <a class="site-footer__logo" href="#top" data-i18n-aria-label="a11y.home" aria-label="Berifors Redovisning AB — till toppen">
+          <img
+            src="berifors-assets/assets/logos/logo-horizontal-reversed.svg"
+            alt="Berifors Redovisning AB"
+            data-shared-alt="company.name"
+            width="220"
+            height="56"
+            decoding="async"
+          />
+        </a>
+        <p class="site-footer__slogan" data-footer-slogan>Trygghet · Omtanke · Kvalitet</p>
+        <nav class="site-footer__nav" data-i18n-aria-label="a11y.footerNav" aria-label="Sidfotens navigation">
+          <a href="#services" data-i18n="nav.services">Tjänster</a>
+          <a href="#about" data-i18n="nav.about">Om oss</a>
+          <a href="#contact" data-i18n="nav.contact">Kontakta oss</a>
+        </nav>
+        <p class="site-footer__copy">
+          <span data-copyright-year>2026</span>
+          <span data-shared="company.name">Berifors Redovisning AB</span>.
+          <span data-i18n="footer.rights">Alla rättigheter förbehållna.</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="content/site-content.js?v=20261202-clean1" defer></script>
+    <script src="js/main.js?v=20261202-clean1" defer></script>
+  </body>
+</html>

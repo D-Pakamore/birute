@@ -1,20 +1,37 @@
 # Berifors Redovisning AB
 
-Static Swedish single-page website. Project preparation and design documentation are complete; implementation has not started. `index.html`, `css/style.css` and `js/main.js` are intentionally empty. No form, backend, database, build tooling or dependencies.
+Static Swedish one-page website for Berifors Redovisning AB, with Lithuanian and English language switching. Version 1 is plain HTML, CSS and vanilla JavaScript — no form, backend, database, build tooling or npm dependencies.
+
+## Current status
+
+The full landing page (header, hero, services, about, contact, footer) is implemented with centralized SV/LT/EN content. Language controls are **LT | EN | SE** (Swedish uses display label SE, internal code `sv`). On desktop they are visible beside the navigation; on mobile and compact layouts they appear inside the hamburger menu only. With JavaScript enabled, in-page navigation and language switching keep the browser URL unchanged (no `#section` or `?lang=` writes, no extra history entries). See [docs/CLEAN_URL_NAVIGATION.md](docs/CLEAN_URL_NAVIGATION.md) and related reports. Owner review is required before release.
+
+## Run locally
+
+Any static file server from the repository root works, for example:
+
+```bash
+python3 -m http.server 8765 --bind 127.0.0.1
+```
+
+Open `http://127.0.0.1:8765/`. Language preference is stored in the browser (`berifors.language`). Legacy inbound `?lang=sv|se|lt|en` may still seed the first visit when nothing is saved, but the site does not rewrite the address bar.
 
 ## Design reference
 
-Read [Website design specification](docs/DESIGN.md) before implementation. For the newly approved hero and navigation, follow [Hero implementation brief](docs/HERO_IMPLEMENTATION.md) and [approved desktop mockup](docs/references/hero-approved.png). This brief supersedes the earlier hero in the asset preview. It documents the approved direction, palette, typography, spacing, responsive layout, component states, SVG asset mapping and version 1 constraints. The asset pack's [preview](berifors-assets/preview.html) is a visual specimen, not the production website; its form is excluded from version 1.
+1. [Clean URL navigation](docs/CLEAN_URL_NAVIGATION.md)
+2. [Landing page implementation brief](docs/LANDING_PAGE_IMPLEMENTATION.md)
+3. [Hero implementation brief](docs/HERO_IMPLEMENTATION.md) and [approved hero screenshot](docs/references/hero-approved.png)
+4. [Website design specification](docs/DESIGN.md)
+5. [Design tokens](berifors-assets/design/tokens.css)
+6. [Asset pack README](berifors-assets/README.md)
 
 ## Structure
 
-- `index.html` — future landing page.
-- `css/style.css` — future website stylesheet.
-- `js/main.js` — future website interactions.
-- `docs/DESIGN.md` — project-level design specification.
-- `docs/HERO_IMPLEMENTATION.md` — approved hero/navigation design and implementation acceptance criteria.
-- `docs/references/hero-approved.png` — exact approved desktop hero image (documentation only).
-- `berifors-assets/` — complete extracted brand asset pack, including SVGs, [design tokens](berifors-assets/design/tokens.css), documentation and original asset preview.
-- `berifors-assets.zip` — original archive, retained unchanged.
-
-See [asset usage instructions](berifors-assets/README.md) and [asset inventory](berifors-assets/design/asset-inventory.md). Do not publish the reference gallery or archive as part of the production page unnecessarily.
+- `index.html` — one-page site (Swedish no-JS fallback)
+- `css/style.css` — website stylesheet
+- `js/main.js` — mobile menu and locale switching
+- `content/site-content.js` — centralized SV/LT/EN + shared facts
+- `fonts/` — locally hosted Playfair Display and Inter (OFL)
+- `docs/` — design specs and implementation reports
+- `berifors-assets/` — brand assets and tokens
+- `berifors-assets.zip` — original archive, retained unchanged
