@@ -5,6 +5,11 @@
 **Reviewed baseline:** `9589446017e1d89fd16138d8c9beaa90bbecd270`  
 **Scope:** Interaction behavior only. Preserve the current layout, brand, typography, artwork, translated content and compact mobile header (LT/EN/SE inside hamburger menu). No new routes, backend or dependencies.
 
+
+## Supersession — multilingual SEO (2026-12-06)
+
+Language switching is no longer required to keep the browser URL unchanged. Per [MULTILINGUAL_SEO_IMPLEMENTATION.md](MULTILINGUAL_SEO_IMPLEMENTATION.md) and [MULTILINGUAL_SEO_STRATEGY.md](MULTILINGUAL_SEO_STRATEGY.md), each locale has a crawlable canonical path (`/`, `/lt/`, `/en/`) and language controls are real navigational links. Ordinary same-document section navigation (no hash/query/history writes with JS) remains in force.
+
 ## 1. Owner requirement
 
 This is a one-page website. Using internal navigation, footer links, hero CTAs, logo links or language buttons must not change the browser address bar, append a fragment such as `#services`, add a query parameter such as `?lang=lt`, create a history entry or reload the page. A normal visit to the bare root URL must retain that exact URL throughout all those interactions.

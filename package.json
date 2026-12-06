@@ -1,0 +1,15 @@
+{
+  "name": "birute",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static multilingual website for Berifors Redovisning AB (SV/LT/EN).",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0"
+  }
+}

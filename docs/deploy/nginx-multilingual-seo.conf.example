@@ -1,0 +1,56 @@
+# Example Nginx snippet for Berifors multilingual SEO routes.
+# Review and adapt before applying. Do not overwrite Certbot/SSL or unrelated sites.
+# Assumed document root: /srv/birute
+#
+# Place map{} directives in the http {} context. Place location{} rules in the
+# matching server {} block for beriforsredovisning.se (HTTPS), after coordinating
+# with existing Certbot-managed configuration.
+
+# --- http context ---
+# map $request_uri $berifors_legacy_lang {
+#   default "";
+#   "~*(?:^|[?&])lang=(?:sv|se)(?:&|$)" "/";
+#   "~*(?:^|[?&])lang=lt(?:&|$)" "/lt/";
+#   "~*(?:^|[?&])lang=en(?:&|$)" "/en/";
+# }
+
+# --- server context (HTTPS canonical host) ---
+# server_name beriforsredovisning.se;
+# root /srv/birute;
+# index index.html;
+#
+# # Deny source / tooling paths (keep ACME challenge locations intact if present).
+# location ^~ /.git { deny all; return 404; }
+# location ^~ /docs/ { deny all; return 404; }
+# location ^~ /templates/ { deny all; return 404; }
+# location ^~ /scripts/ { deny all; return 404; }
+# location ^~ /node_modules/ { deny all; return 404; }
+# location = /package.json { deny all; return 404; }
+# location = /package-lock.json { deny all; return 404; }
+# location = /README.md { deny all; return 404; }
+# location ~* \.(zip)$ { deny all; return 404; }
+#
+# # Canonicalize Swedish aliases
+# location = /sv { return 301 /; }
+# location = /sv/ { return 301 /; }
+# location = /index.html { return 301 /; }
+#
+# # Locale trailing-slash aliases
+# location = /lt { return 301 /lt/; }
+# location = /en { return 301 /en/; }
+# location = /lt/index.html { return 301 /lt/; }
+# location = /en/index.html { return 301 /en/; }
+#
+# # Legacy ?lang= allowlisted redirects (original request URI).
+# # Prefer an exact if/rewrite guarded on $request_uri rather than rewritten URIs.
+# if ($berifors_legacy_lang != "") {
+#   return 301 $berifors_legacy_lang;
+# }
+#
+# location / {
+#   try_files $uri $uri/ =404;
+# }
+#
+# Owner validation (after merge + deploy approval only):
+#   sudo nginx -t && sudo systemctl reload nginx
+#   git -C /srv/birute pull --ff-only origin main
