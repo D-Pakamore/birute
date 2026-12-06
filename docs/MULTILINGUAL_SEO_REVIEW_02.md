@@ -1,0 +1,13 @@
+# Multilingual SEO — review 02
+
+Reviewed 4a5121252b6acdf9e94a654842303c11cd402440 against review 01. Static generation, structured data corrections, root-only legacy mapping and direct canonical index serving accepted at source level. Agent reports successful isolated Nginx and expanded browser tests; reviewer has not independently executed those tests. No application redesign or further build refactoring requested.
+
+## Remaining deployment configuration corrections
+
+1. The optional generic regex location for HTML freshness precedes the generic dotfile regex and can win for hidden HTML files; it also does not apply to the exact canonical /, /lt/, /en/ locations. Remove that broad HTML regex and set Cache-Control no-cache on the three exact canonical locations (coordinate header inheritance with existing production security headers). Verify actual response headers.
+2. The example still leaves /berifors-assets/assets/reference/ and unused /berifors-assets/design/ materials accessible. Deny these, allowing the exact /berifors-assets/design/tokens.css required by CSS. Deny directory aliases too. Ensure generic hidden-file protection cannot be bypassed by other locations; preserve ACME challenge only if needed. No need to reorganize repository or remove assets.
+3. The three explicit index.html redirects currently drop tracking query parameters, unlike slash aliases. Preserve $is_args$args on those three redirects; verify normal tracking URLs retain query and final canonical tags remain clean. Keep the sole-parameter root legacy policy pending owner acceptance; no complex tracking parser needed unless owner requests it.
+
+## Evidence and handoff
+
+Retest the actual proposed server rules using isolated Nginx; provide reproducible harness instructions (not just a temporary path) and results for the changed cases, including /?utm=x, /lt/index.html?utm=x, /en/index.html?utm=x, /index.html?utm=x, /berifors-assets/design/tokens.css, unused design/reference files, nested dotfile HTML denial and canonical page Cache-Control. Ensure no regressions in the previous curl matrix. Update implementation report with correction results, and explicitly distinguish reported visual/browser evidence from production-only checks. The report still lacks explicit all-binding comparison and schema validation evidence requested in review 01; record these if executed, otherwise state limitation. Do not introduce a new test framework or repeat unrelated redesign. Owner must confirm canonical HTTPS host, lt vs lt-LT, sole-parameter legacy policy before release. No merge or deploy. Stop for owner review.
