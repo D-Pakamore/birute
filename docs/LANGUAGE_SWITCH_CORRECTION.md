@@ -66,3 +66,7 @@ For each of LT, EN and SE:
 Implement only corrections needed for the above. Update README and [LANDING_PAGE_IMPLEMENTATION_REPORT.md](LANDING_PAGE_IMPLEMENTATION_REPORT.md) with the new label/order, architecture, root cause evidence, real test results and screenshot paths. Add `docs/LANGUAGE_SWITCH_CORRECTION_REPORT.md` or a clearly labeled correction section in the existing report; include commit and files, all acceptance checks and unresolved blockers. No deployment, no merge and no unrelated UI/content change. Commit to the current development branch and stop for owner review.
 
 **Definition of done:** LT, EN and SE buttons are directly visible on every screen, switch every localized string correctly in both directions, keep the correct state and persistence, and remain robust under invalid input/failure conditions while preserving the original Swedish fallback and established website design.
+
+## Supersession — multilingual SEO (2026-12-06)
+
+Runtime DOM language switching and URL-preserving locale buttons are superseded by static per-locale pages and real language links. See [MULTILINGUAL_SEO_IMPLEMENTATION.md](MULTILINGUAL_SEO_IMPLEMENTATION.md). Mobile placement of the single LT|EN|SE group inside the expanded hamburger menu remains applicable.

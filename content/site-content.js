@@ -9,6 +9,11 @@
       "contact.phoneHref": "tel:+46700963393",
       "contact.email": "birute.sofia@beriforsredovisning.se",
       "contact.emailHref": "mailto:birute.sofia@beriforsredovisning.se",
+      "contact.streetAddress": "Låsfjädersgatan 11",
+      "contact.addressArea": "Hackefors",
+      "contact.postalCode": "589 41",
+      "contact.addressLocality": "Linköping",
+      "contact.addressCountry": "SE",
       "contact.addressLines": ["Låsfjädersgatan 11", "Hackefors", "589 41 Linköping"],
       "software.names": ["Visma Spcs", "Visma eEkonomi", "Pyramid", "Fortnox", "Excel"],
       languages: {

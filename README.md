@@ -1,37 +1,59 @@
 # Berifors Redovisning AB
 
-Static Swedish one-page website for Berifors Redovisning AB, with Lithuanian and English language switching. Version 1 is plain HTML, CSS and vanilla JavaScript — no form, backend, database, build tooling or npm dependencies.
+Static multilingual one-page website for Berifors Redovisning AB (Swedish, Lithuanian, English). Pages are generated at build time from a shared template and content dictionary, then served as plain HTML/CSS/JS — no backend, database or permanently running build service in production.
 
 ## Current status
 
-The full landing page (header, hero, services, about, contact, footer) is implemented with centralized SV/LT/EN content. Language controls are **LT | EN | SE** (Swedish uses display label SE, internal code `sv`). On desktop they are visible beside the navigation; on mobile and compact layouts they appear inside the hamburger menu only. With JavaScript enabled, in-page navigation and language switching keep the browser URL unchanged (no `#section` or `?lang=` writes, no extra history entries). See [docs/CLEAN_URL_NAVIGATION.md](docs/CLEAN_URL_NAVIGATION.md) and related reports. Owner review is required before release.
+Three independently crawlable locales:
+
+| UI | Path | `html lang` | hreflang |
+| --- | --- | --- | --- |
+| SE | `/` | `sv` | `sv-SE` |
+| LT | `/lt/` | `lt` | `lt` |
+| EN | `/en/` | `en` | `en` |
+
+Language controls are real links (**LT | EN | SE**). Same-document section navigation still scrolls without writing hash/query/history when JavaScript is available. See [docs/MULTILINGUAL_SEO_IMPLEMENTATION.md](docs/MULTILINGUAL_SEO_IMPLEMENTATION.md). Owner review is required before production deployment.
+
+## Edit → build → commit
+
+1. Edit `templates/index.html` and/or `content/site-content.js` (never edit generated HTML by hand).
+2. Install locked build dependency: `npm ci`
+3. Generate outputs: `npm run build`
+4. Confirm a clean deterministic result (`git diff` should only reflect intentional edits). Prefer building twice in separate invocations and comparing tracked outputs.
+5. Commit template, content, scripts, lockfile **and** generated `index.html`, `lt/index.html`, `en/index.html`, `sitemap.xml`, `robots.txt`.
+
+Production hosts only need a static file server (Nginx). Node is not required at runtime.
 
 ## Run locally
 
-Any static file server from the repository root works, for example:
-
 ```bash
-python3 -m http.server 8765 --bind 127.0.0.1
+npm ci
+npm run build
 ```
 
-Open `http://127.0.0.1:8765/`. Language preference is stored in the browser (`berifors.language`). Legacy inbound `?lang=sv|se|lt|en` may still seed the first visit when nothing is saved, but the site does not rewrite the address bar.
+Serve the repository root with Nginx (preferred for redirect checks) or any static server. Canonical paths:
 
-## Design reference
+- Swedish: `/`
+- Lithuanian: `/lt/`
+- English: `/en/`
 
-1. [Clean URL navigation](docs/CLEAN_URL_NAVIGATION.md)
-2. [Landing page implementation brief](docs/LANDING_PAGE_IMPLEMENTATION.md)
-3. [Hero implementation brief](docs/HERO_IMPLEMENTATION.md) and [approved hero screenshot](docs/references/hero-approved.png)
-4. [Website design specification](docs/DESIGN.md)
+Production redirects (`/sv/` → `/`, sole-parameter legacy `?lang=`, host canonicalization, source-path denials) belong in Nginx — see `docs/deploy/nginx-multilingual-seo.conf.example`.
+
+## Design / docs reference
+
+1. [Multilingual SEO implementation](docs/MULTILINGUAL_SEO_IMPLEMENTATION.md)
+2. [Multilingual SEO strategy](docs/MULTILINGUAL_SEO_STRATEGY.md)
+3. [Clean URL navigation](docs/CLEAN_URL_NAVIGATION.md) (section scrolling; language URL rule superseded)
+4. [Landing page / hero / design](docs/LANDING_PAGE_IMPLEMENTATION.md) briefs and [DESIGN.md](docs/DESIGN.md)
 5. [Design tokens](berifors-assets/design/tokens.css)
-6. [Asset pack README](berifors-assets/README.md)
 
 ## Structure
 
-- `index.html` — one-page site (Swedish no-JS fallback)
-- `css/style.css` — website stylesheet
-- `js/main.js` — mobile menu and locale switching
-- `content/site-content.js` — centralized SV/LT/EN + shared facts
-- `fonts/` — locally hosted Playfair Display and Inter (OFL)
-- `docs/` — design specs and implementation reports
-- `berifors-assets/` — brand assets and tokens
-- `berifors-assets.zip` — original archive, retained unchanged
+- `templates/index.html` — editable source template
+- `content/site-content.js` — authoritative SV/LT/EN + shared facts
+- `scripts/build.mjs` — deterministic generator (`npm run build`)
+- `index.html`, `lt/index.html`, `en/index.html` — generated pages
+- `sitemap.xml`, `robots.txt` — generated discovery files
+- `css/style.css`, `js/main.js` — shared styles and progressive nav enhancement
+- `fonts/`, `berifors-assets/` — typography and brand assets
+- `docs/` — specs, reports, Nginx example

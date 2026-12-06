@@ -369,6 +369,10 @@ a {
 }
 
 .lang-switch__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
   min-width: 44px;
   min-height: 44px;
   padding: 0 0.65rem;
@@ -380,11 +384,14 @@ a {
   font-size: 0.8125rem;
   font-weight: 700;
   letter-spacing: 0.04em;
+  line-height: 1;
+  text-decoration: none;
   cursor: pointer;
   transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
 .lang-switch__btn.is-active,
+.lang-switch__btn[aria-current="page"],
 .lang-switch__btn[aria-pressed="true"] {
   background: var(--color-action);
   border-color: var(--color-action);
@@ -400,13 +407,14 @@ a {
 }
 
 .lang-switch__btn.is-active:hover,
+.lang-switch__btn[aria-current="page"]:hover,
 .lang-switch__btn[aria-pressed="true"]:hover {
   background: var(--color-action-hover);
   border-color: var(--color-action-hover);
   color: var(--brand-white);
 }
 
-.no-js .lang-switch,
+/* Language links remain visible without JS; only the hamburger toggle is enhancement-only. */
 .no-js .menu-toggle {
   display: none !important;
 }
