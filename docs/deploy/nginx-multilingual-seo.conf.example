@@ -1,56 +1,124 @@
-# Example Nginx snippet for Berifors multilingual SEO routes.
-# Review and adapt before applying. Do not overwrite Certbot/SSL or unrelated sites.
-# Assumed document root: /srv/birute
+# Berifors multilingual SEO — reviewable Nginx example (R1/R2 corrections)
 #
-# Place map{} directives in the http {} context. Place location{} rules in the
-# matching server {} block for beriforsredovisning.se (HTTPS), after coordinating
-# with existing Certbot-managed configuration.
+# HOW TO USE
+# 1. Copy the http-context map into the http {} block (do not nest maps in server {}).
+# 2. Merge the server-context locations into the existing HTTPS server for
+#    beriforsredovisning.se. Coordinate with Certbot-managed listen/ssl directives;
+#    do not replace the whole server block or remove ACME challenge locations.
+# 3. Set root to the deployed static tree (example: /srv/birute).
+# 4. Validate offline first: nginx -t -c <this-file-or-test-harness>, then curl matrix.
+# 5. After owner approval only: nginx -t && systemctl reload nginx.
+#
+# Assumed document root layout matches the git repository root (generated HTML,
+# css/, js/, fonts/, berifors-assets/, sitemap.xml, robots.txt).
+#
+# HTML revalidation (practical):
+# - HTML: Cache-Control "no-cache" or short max-age so locale/metadata updates appear quickly.
+# - Versioned CSS/JS (?v=…) and fingerprinted logo URLs: long cache is fine.
+# - After deploy: hard-refresh once; confirm View Source shows expected canonical/hreflang.
+#
+# Legacy ?lang= policy (documented intentional simplification):
+# - Migration applies ONLY to the site root path "/" when the query string is exactly
+#   one allowlisted lang parameter (case-insensitive sv|se|lt|en).
+# - Mixed queries such as /?utm=x&lang=lt do NOT redirect (Swedish root is served).
+# - /lt/?lang=en stays Lithuanian; /missing?lang=lt stays 404; assets ignore lang.
+# - Duplicate lang= values or invalid codes do not redirect.
+# Owner may later extend preservation of tracking params; confirm before changing.
 
-# --- http context ---
-# map $request_uri $berifors_legacy_lang {
-#   default "";
-#   "~*(?:^|[?&])lang=(?:sv|se)(?:&|$)" "/";
-#   "~*(?:^|[?&])lang=lt(?:&|$)" "/lt/";
-#   "~*(?:^|[?&])lang=en(?:&|$)" "/en/";
-# }
+# =============================================================================
+# http context
+# =============================================================================
 
-# --- server context (HTTPS canonical host) ---
-# server_name beriforsredovisning.se;
-# root /srv/birute;
-# index index.html;
+# Sole-parameter legacy language on root only ($request_uri includes original query).
+map $request_uri $berifors_legacy_lang {
+    default                 "";
+    "~*^/\?lang=(?i:sv|se)$"  "/";
+    "~*^/\?lang=(?i:lt)$"     "/lt/";
+    "~*^/\?lang=(?i:en)$"     "/en/";
+}
+
+# =============================================================================
+# server context (HTTPS canonical host — merge with Certbot block)
+# =============================================================================
 #
-# # Deny source / tooling paths (keep ACME challenge locations intact if present).
-# location ^~ /.git { deny all; return 404; }
-# location ^~ /docs/ { deny all; return 404; }
-# location ^~ /templates/ { deny all; return 404; }
-# location ^~ /scripts/ { deny all; return 404; }
-# location ^~ /node_modules/ { deny all; return 404; }
-# location = /package.json { deny all; return 404; }
-# location = /package-lock.json { deny all; return 404; }
-# location = /README.md { deny all; return 404; }
-# location ~* \.(zip)$ { deny all; return 404; }
+# server {
+#     server_name beriforsredovisning.se;
+#     root /srv/birute;
+#     index index.html;
 #
-# # Canonicalize Swedish aliases
-# location = /sv { return 301 /; }
-# location = /sv/ { return 301 /; }
-# location = /index.html { return 301 /; }
+#     # Optional HTML freshness (adapt if a CDN sits in front).
+#     location ~* \.html$ {
+#         add_header Cache-Control "no-cache" always;
+#     }
 #
-# # Locale trailing-slash aliases
-# location = /lt { return 301 /lt/; }
-# location = /en { return 301 /en/; }
-# location = /lt/index.html { return 301 /lt/; }
-# location = /en/index.html { return 301 /en/; }
+#     # --- Protect source / tooling (directory aliases without trailing slash) ---
+#     location ^~ /.git { deny all; return 404; }
+#     location ^~ /.gitignore { deny all; return 404; }
+#     location ^~ /.env { deny all; return 404; }
+#     location ~ /\. { deny all; return 404; }   # other dotfiles; keep ACME exceptions above if needed
 #
-# # Legacy ?lang= allowlisted redirects (original request URI).
-# # Prefer an exact if/rewrite guarded on $request_uri rather than rewritten URIs.
-# if ($berifors_legacy_lang != "") {
-#   return 301 $berifors_legacy_lang;
+#     location ^~ /docs { deny all; return 404; }
+#     location ^~ /templates { deny all; return 404; }
+#     location ^~ /scripts { deny all; return 404; }
+#     location ^~ /content { deny all; return 404; }
+#     location ^~ /node_modules { deny all; return 404; }
+#
+#     location = /package.json { deny all; return 404; }
+#     location = /package-lock.json { deny all; return 404; }
+#     location = /README.md { deny all; return 404; }
+#     location = /.gitignore { deny all; return 404; }
+#
+#     location ~* \.(zip)$ { deny all; return 404; }
+#
+#     # Block unused design/preview/reference materials while keeping live tokens/fonts/assets.
+#     location ^~ /berifors-assets/preview.html { deny all; return 404; }
+#     location ^~ /berifors-assets/README.md { deny all; return 404; }
+#     location ^~ /docs/references { deny all; return 404; }
+#
+#     # Live public assets remain available under:
+#     #   /css/  /js/  /fonts/  /berifors-assets/design/tokens.css
+#     #   /berifors-assets/assets/… (logos, icons, illustrations, social/og-cover.png, favicon)
+#     #   /sitemap.xml  /robots.txt  /  /lt/  /en/
+#
+#     # --- Canonical locale pages: serve index files directly (no self-redirect) ---
+#     location = / {
+#         try_files /index.html =404;
+#     }
+#     location = /lt/ {
+#         try_files /lt/index.html =404;
+#     }
+#     location = /en/ {
+#         try_files /en/index.html =404;
+#     }
+#
+#     # Client-requested index.html aliases only ($request_uri), not internal index redirects.
+#     location = /index.html {
+#         if ($request_uri ~* "^/index\.html(?:\?|$)") { return 301 /; }
+#         try_files /index.html =404;
+#     }
+#     location = /lt/index.html {
+#         if ($request_uri ~* "^/lt/index\.html(?:\?|$)") { return 301 /lt/; }
+#         try_files /lt/index.html =404;
+#     }
+#     location = /en/index.html {
+#         if ($request_uri ~* "^/en/index\.html(?:\?|$)") { return 301 /en/; }
+#         try_files /en/index.html =404;
+#     }
+#
+#     # Swedish / slash aliases (preserve unrelated query via $is_args$args where useful)
+#     location = /sv { return 301 /$is_args$args; }
+#     location = /sv/ { return 301 /$is_args$args; }
+#     location = /lt { return 301 /lt/$is_args$args; }
+#     location = /en { return 301 /en/$is_args$args; }
+#
+#     # Legacy root ?lang= (sole parameter) — uses original $request_uri via map above.
+#     if ($berifors_legacy_lang != "") {
+#         return 301 $berifors_legacy_lang;
+#     }
+#
+#     location / {
+#         try_files $uri $uri/ =404;
+#     }
 # }
 #
-# location / {
-#   try_files $uri $uri/ =404;
-# }
-#
-# Owner validation (after merge + deploy approval only):
-#   sudo nginx -t && sudo systemctl reload nginx
-#   git -C /srv/birute pull --ff-only origin main
+# Companion HTTP→HTTPS / non-canonical host redirects should remain Certbot/owner managed.

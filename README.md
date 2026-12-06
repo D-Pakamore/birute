@@ -17,9 +17,9 @@ Language controls are real links (**LT | EN | SE**). Same-document section navig
 ## Edit → build → commit
 
 1. Edit `templates/index.html` and/or `content/site-content.js` (never edit generated HTML by hand).
-2. Install build dependency once: `npm install`
+2. Install locked build dependency: `npm ci`
 3. Generate outputs: `npm run build`
-4. Confirm a clean deterministic result (`git diff` should only reflect intentional edits).
+4. Confirm a clean deterministic result (`git diff` should only reflect intentional edits). Prefer building twice in separate invocations and comparing tracked outputs.
 5. Commit template, content, scripts, lockfile **and** generated `index.html`, `lt/index.html`, `en/index.html`, `sitemap.xml`, `robots.txt`.
 
 Production hosts only need a static file server (Nginx). Node is not required at runtime.
@@ -27,17 +27,17 @@ Production hosts only need a static file server (Nginx). Node is not required at
 ## Run locally
 
 ```bash
+npm ci
 npm run build
-python3 -m http.server 8765 --bind 127.0.0.1
 ```
 
-Open:
+Serve the repository root with Nginx (preferred for redirect checks) or any static server. Canonical paths:
 
-- Swedish: `http://127.0.0.1:8765/`
-- Lithuanian: `http://127.0.0.1:8765/lt/`
-- English: `http://127.0.0.1:8765/en/`
+- Swedish: `/`
+- Lithuanian: `/lt/`
+- English: `/en/`
 
-Local Python serving does not apply production redirects (`/sv/` → `/`, legacy `?lang=`, host canonicalization). Those belong in Nginx — see `docs/deploy/nginx-multilingual-seo.conf.example`.
+Production redirects (`/sv/` → `/`, sole-parameter legacy `?lang=`, host canonicalization, source-path denials) belong in Nginx — see `docs/deploy/nginx-multilingual-seo.conf.example`.
 
 ## Design / docs reference
 

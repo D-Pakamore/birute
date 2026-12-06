@@ -2,12 +2,12 @@
 /**
  * Deterministic static generator for Berifors multilingual pages.
  * Edit templates/index.html + content/site-content.js, then run:
- *   npm run build
+ *   npm ci && npm run build
  * Commit generated HTML, sitemap.xml and robots.txt.
  */
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { fileURLToPath, pathToFileURL } from "node:url";
+import { fileURLToPath } from "node:url";
 import { createRequire } from "node:module";
 import * as cheerio from "cheerio";
 
@@ -26,23 +26,24 @@ const LOCALES = [
 const LANG_ORDER = ["lt", "en", "sv"];
 const DISPLAY = { lt: "LT", en: "EN", sv: "SE" };
 
-const SHARED_KEYS = [
+const SHARED_STRING_KEYS = [
   "company.name",
   "founder.name",
   "contact.phoneDisplay",
   "contact.phoneHref",
   "contact.email",
   "contact.emailHref",
-  "contact.addressLines",
-  "software.names"
+  "contact.streetAddress",
+  "contact.addressArea",
+  "contact.postalCode",
+  "contact.addressLocality",
+  "contact.addressCountry"
 ];
 
 function loadContent() {
   const require = createRequire(import.meta.url);
-  // Ensure a clean load even if re-run in the same process.
   const contentPath = join(ROOT, "content/site-content.js");
   delete require.cache[require.resolve(contentPath)];
-  // site-content.js attaches to globalThis when window is undefined.
   delete globalThis.BERIFORS_CONTENT;
   require(contentPath);
   const content = globalThis.BERIFORS_CONTENT;
@@ -53,9 +54,17 @@ function loadContent() {
 }
 
 function assertNonEmptyString(value, label) {
-  if (typeof value !== "string" || value.length === 0) {
+  if (typeof value !== "string" || value.trim().length === 0) {
     throw new Error(`Invalid string: ${label}`);
   }
+}
+
+function derivedAddressLines(shared) {
+  return [
+    shared["contact.streetAddress"],
+    shared["contact.addressArea"],
+    `${shared["contact.postalCode"]} ${shared["contact.addressLocality"]}`
+  ];
 }
 
 function validateContent(content, templateHtml) {
@@ -63,22 +72,41 @@ function validateContent(content, templateHtml) {
     throw new Error("Content missing shared/locales roots");
   }
 
-  for (const key of SHARED_KEYS) {
+  for (const key of SHARED_STRING_KEYS) {
     if (!Object.prototype.hasOwnProperty.call(content.shared, key)) {
       throw new Error(`Missing shared.${key}`);
     }
+    assertNonEmptyString(content.shared[key], `shared.${key}`);
   }
 
   if (!Array.isArray(content.shared["contact.addressLines"]) || content.shared["contact.addressLines"].length === 0) {
     throw new Error("shared.contact.addressLines must be a nonempty array");
   }
+  for (let i = 0; i < content.shared["contact.addressLines"].length; i += 1) {
+    assertNonEmptyString(content.shared["contact.addressLines"][i], `shared.contact.addressLines[${i}]`);
+  }
+
+  const expectedLines = derivedAddressLines(content.shared);
+  const actualLines = content.shared["contact.addressLines"];
+  if (
+    actualLines.length !== expectedLines.length ||
+    expectedLines.some((line, i) => line !== actualLines[i])
+  ) {
+    throw new Error(
+      `shared.contact.addressLines must match structured address fields: expected ${JSON.stringify(expectedLines)}`
+    );
+  }
+
   if (!Array.isArray(content.shared["software.names"]) || content.shared["software.names"].length === 0) {
     throw new Error("shared.software.names must be a nonempty array");
   }
+  for (let i = 0; i < content.shared["software.names"].length; i += 1) {
+    assertNonEmptyString(content.shared["software.names"][i], `shared.software.names[${i}]`);
+  }
+
   if (!content.shared.languages) {
     throw new Error("shared.languages missing");
   }
-
   for (const code of ["sv", "lt", "en"]) {
     assertNonEmptyString(content.shared.languages[code], `shared.languages.${code}`);
   }
@@ -96,11 +124,18 @@ function validateContent(content, templateHtml) {
   required.add("values.care");
   required.add("values.quality");
 
+  let previousKeys = null;
   for (const code of ["sv", "lt", "en"]) {
     const locale = content.locales[code];
     if (!locale) {
       throw new Error(`Missing locale ${code}`);
     }
+    const keys = Object.keys(locale).sort();
+    if (previousKeys && keys.join("\0") !== previousKeys.join("\0")) {
+      throw new Error(`Locale keysets differ between locales (checked at ${code})`);
+    }
+    previousKeys = keys;
+
     for (const key of required) {
       if (!Object.prototype.hasOwnProperty.call(locale, key)) {
         throw new Error(`${code} missing ${key}`);
@@ -135,8 +170,16 @@ function absoluteUrl(path) {
   return `${ORIGIN}${path}`;
 }
 
-function escapeJson(value) {
-  return JSON.stringify(value);
+/** Serialize JSON for embedding in <script type="application/ld+json"> safely. */
+function escapeJsonLd(value) {
+  return JSON.stringify(value).replace(/</g, "\\u003c");
+}
+
+function cheerioAttr(text) {
+  return text
+    .replace(/&/g, "&amp;")
+    .replace(/"/g, "&quot;")
+    .replace(/</g, "&lt;");
 }
 
 function renderLocale(content, templateHtml, localeCfg) {
@@ -146,7 +189,6 @@ function renderLocale(content, templateHtml, localeCfg) {
 
   $("html").attr("lang", localeCfg.code).removeClass("no-js").addClass("no-js");
 
-  // Root-relative assets
   $("[href]").each((_, el) => {
     const href = $(el).attr("href");
     if (!href) return;
@@ -161,7 +203,6 @@ function renderLocale(content, templateHtml, localeCfg) {
     $(el).attr("src", withVersion(rootRelative(src)));
   });
 
-  // Shared facts
   $("[data-shared]").each((_, el) => {
     const key = $(el).attr("data-shared");
     const value = shared[key];
@@ -199,7 +240,6 @@ function renderLocale(content, templateHtml, localeCfg) {
     }
   });
 
-  // Locale strings
   $("[data-i18n]").each((_, el) => {
     const key = $(el).attr("data-i18n");
     $(el).text(locale[key]);
@@ -226,7 +266,6 @@ function renderLocale(content, templateHtml, localeCfg) {
     .attr("data-menu-close", locale["a11y.menuClose"])
     .text(locale["a11y.menuOpen"]);
 
-  // Language switcher → real anchors
   const $switch = $("#lang-switch");
   $switch.removeAttr("hidden");
   $switch.empty();
@@ -236,7 +275,7 @@ function renderLocale(content, templateHtml, localeCfg) {
     const $a = $("<a></a>")
       .addClass("lang-switch__btn")
       .attr("href", cfg.path)
-      .attr("hreflang", cfg.hreflang.split("-")[0] === "sv" ? "sv" : cfg.hreflang)
+      .attr("hreflang", code)
       .attr("lang", code)
       .attr("aria-label", shared.languages[code])
       .text(DISPLAY[code]);
@@ -245,13 +284,7 @@ function renderLocale(content, templateHtml, localeCfg) {
     }
     $switch.append($a);
   }
-  // Use language-tag form for hreflang on anchors: sv, lt, en
-  $switch.find("a").each((_, el) => {
-    const code = $(el).attr("lang");
-    $(el).attr("hreflang", code);
-  });
 
-  // Head SEO metadata
   $("link[rel='canonical']").remove();
   $('link[rel="alternate"][hreflang]').remove();
   $("meta[property^='og:']").remove();
@@ -291,21 +324,19 @@ function renderLocale(content, templateHtml, localeCfg) {
     email: shared["contact.email"],
     address: {
       "@type": "PostalAddress",
-      streetAddress: shared["contact.addressLines"][0],
-      addressLocality: "Linköping",
-      postalCode: "589 41",
-      addressCountry: "SE"
+      streetAddress: shared["contact.streetAddress"],
+      addressLocality: shared["contact.addressLocality"],
+      postalCode: shared["contact.postalCode"],
+      addressCountry: shared["contact.addressCountry"]
     },
-    description: locale["meta.description"],
-    inLanguage: localeCfg.code
+    description: locale["meta.description"]
   };
-  head.append(`<script type="application/ld+json">${escapeJson(jsonLd)}</script>`);
+  // addressArea (Hackefors) is retained in display lines; PostalAddress has no standard sublocality requirement here.
+  head.append(`<script type="application/ld+json">${escapeJsonLd(jsonLd)}</script>`);
 
-  // Strip obsolete runtime content script; keep progressive nav JS only.
   $('script[src*="site-content.js"]').remove();
   $('script[src*="main.js"]').attr("src", `/js/main.js?v=${ASSET_VERSION}`);
 
-  // Remove binding attrs that are no longer needed at runtime (keep semantic markup).
   const stripAttrs = [
     "data-i18n",
     "data-i18n-aria-label",
@@ -321,20 +352,12 @@ function renderLocale(content, templateHtml, localeCfg) {
     $(`[${attr}]`).removeAttr(attr);
   }
 
-  // Marker comment for generated files
   const html = $.html();
   const marked = html.replace(
     "<!DOCTYPE html>",
     `<!DOCTYPE html>\n<!-- Generated by scripts/build.mjs — do not edit directly; edit templates/index.html and the content dictionary, then run npm run build. -->`
   );
   return marked.endsWith("\n") ? marked : `${marked}\n`;
-}
-
-function cheerioAttr(text) {
-  return text
-    .replace(/&/g, "&amp;")
-    .replace(/"/g, "&quot;")
-    .replace(/</g, "&lt;");
 }
 
 function buildSitemap() {
@@ -368,17 +391,17 @@ function main() {
   outputs["sitemap.xml"] = buildSitemap();
   outputs["robots.txt"] = buildRobots();
 
-  for (const [rel, body] of Object.entries(outputs)) {
-    writeGenerated(rel, body);
-  }
-
-  // Determinism check: rebuild in-memory and compare
+  // All validation/rendering/determinism completed before writes.
   for (const loc of LOCALES) {
     const again = renderLocale(content, templateHtml, loc);
     const rel = loc.dir === "." ? "index.html" : join(loc.dir, "index.html");
     if (again !== outputs[rel]) {
       throw new Error(`Nondeterministic build for ${rel}`);
     }
+  }
+
+  for (const [rel, body] of Object.entries(outputs)) {
+    writeGenerated(rel, body);
   }
 
   console.log("Built:");
